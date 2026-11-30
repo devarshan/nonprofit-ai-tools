@@ -1,0 +1,11 @@
+{
+  "name": "first-stop",
+  "private": true,
+  "scripts": {
+    "predev": "test -d first-stop/node_modules || npm --prefix first-stop install --no-audit --no-fund",
+    "dev": "npm --prefix first-stop run dev",
+    "build": "npm --prefix first-stop run build",
+    "test": "npm --prefix first-stop test",
+    "lint": "npm --prefix first-stop run lint"
+  }
+}
