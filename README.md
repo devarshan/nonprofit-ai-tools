@@ -1,15 +1,16 @@
-# Nonprofit AI Tools Directory
+# The nonprofit AI desk
 
-Searchable, filterable directory of AI tools with free or discounted pricing for registered nonprofits.
+What a registered nonprofit should pay for, what it can claim, and what the discount leaves out.
 
-Live site: https://devarshan.github.io/nonprofit-ai-tools (enable GitHub Pages if not already live)
+Live: https://devarshan.github.io/nonprofit-ai-tools
 
-## Features
-- Client-side search and filters (Free / Discount / Category)
-- Cards with current nonprofit pricing, verification method (mostly Goodstack), eligibility notes, and official links
-- Prices checked against vendor pages as of November 2026
+## What it does
 
-## Data sources
-Compiled from official OpenAI, Anthropic, Google, Microsoft, Canva, ElevenLabs, Perplexity, Make, Notion, and Zapier nonprofit program pages, plus verified 2026 nonprofit pricing roundups.
+- An order of operations: one assistant, the free suites, then a tool with a job you can name
+- A year-of-cost calculator. The rates in it were read on vendor pages on 1 December 2026
+- A searchable index. Rows marked Prior were not re-opened for this edition
+- A verification packet you can take into Goodstack, Microsoft, and TechSoup
 
-Always confirm the latest terms on the provider’s site before applying.
+`1 Dec` on a row means the price was read on the provider's site that day. `Prior` means the figure comes from a public field guide dated 25 November 2026. If the two disagree, the vendor page wins.
+
+Not affiliated with Compass Pro Bono, Goodstack, TechSoup, or any listed company.

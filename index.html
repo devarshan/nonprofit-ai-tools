@@ -2,279 +2,293 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nonprofit AI Tools Directory — Free & Discounted Pricing 2026</title>
-<meta name="description" content="Searchable directory of AI tools with verified free or discounted pricing for nonprofits. ChatGPT, Claude, Gemini, Canva, Microsoft Copilot and more. Updated November 2026.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonprofit AI desk. What to pay for, read 1 December 2026</title>
+<meta name="description" content="A procurement desk for registered nonprofits: vendor prices re-read on 1 December 2026, what each discount leaves out, and a year of arithmetic for a real staff.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://devarshan.github.io/nonprofit-ai-tools/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f8fafc;
-    --card: #ffffff;
-    --text: #0f172a;
-    --muted: #64748b;
-    --accent: #0d9488;
-    --accent-light: #ccfbf1;
-    --free: #059669;
-    --discount: #d97706;
-    --border: #e2e8f0;
-    --shadow: 0 1px 3px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.04);
+    --paper: #f3efe6;
+    --ink: #1a1814;
+    --soft: #3f3a33;
+    --rule: #cfc6b6;
+    --brass: #6e4210;
+    --free: #1b5c38;
+    --clay: #8a3328;
+    --form: #e7e0d2;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-  header { background: linear-gradient(135deg, #0f766e 0%, #115e59 100%); color: white; padding: 3rem 1.5rem 2.5rem; text-align: center; }
-  header h1 { margin: 0 0 .5rem; font-size: 2.25rem; font-weight: 700; }
-  header p { margin: 0 auto; max-width: 640px; opacity: .92; font-size: 1.1rem; }
-  .last-updated { margin-top: 1rem; font-size: .85rem; opacity: .75; }
-  .controls { position: sticky; top: 0; z-index: 10; background: rgba(248,250,252,.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: center; }
-  input[type="search"] { flex: 1; min-width: 220px; max-width: 420px; padding: .65rem 1rem; border: 1px solid var(--border); border-radius: 999px; font-size: 1rem; outline: none; }
-  input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-light); }
-  .filters { display: flex; flex-wrap: wrap; gap: .5rem; }
-  .filters button { padding: .4rem .9rem; border: 1px solid var(--border); background: white; border-radius: 999px; cursor: pointer; font-size: .875rem; color: var(--muted); }
-  .filters button.active, .filters button:hover { background: var(--accent); color: white; border-color: var(--accent); }
-  main { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.35rem; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
-  .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.08); }
-  .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: .75rem; }
-  .card h2 { margin: 0; font-size: 1.25rem; font-weight: 600; }
-  .badge { font-size: .7rem; font-weight: 600; padding: .2rem .55rem; border-radius: 999px; text-transform: uppercase; letter-spacing: .03em; }
-  .badge.free { background: #d1fae5; color: var(--free); }
-  .badge.discount { background: #fef3c7; color: var(--discount); }
-  .price { font-size: 1.35rem; font-weight: 700; color: var(--accent); margin: .25rem 0; }
-  .normal { font-size: .85rem; color: var(--muted); text-decoration: line-through; }
-  .meta { font-size: .875rem; color: var(--muted); margin: .5rem 0; }
-  .meta strong { color: var(--text); }
-  .card a { display: inline-block; margin-top: auto; padding: .55rem 1rem; background: var(--accent); color: white; text-decoration: none; border-radius: 8px; font-size: .9rem; font-weight: 500; text-align: center; }
-  .card a:hover { background: #0f766e; }
-  .note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 2rem; font-size: .9rem; color: #92400e; }
-  footer { text-align: center; padding: 2rem 1rem; color: var(--muted); font-size: .85rem; }
-  .empty { text-align: center; padding: 3rem; color: var(--muted); }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Public Sans", "Segoe UI", sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  a { color: inherit; }
+  a:hover { color: var(--brass); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .skip { position: absolute; left: -999px; background: #fff; padding: 0.4rem 0.6rem; }
+  .skip:focus { left: 0.75rem; top: 0.75rem; z-index: 9; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+  .mast { border-top: 8px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  .mast-in { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; padding: 0.85rem 0; }
+  .brand { font-family: Newsreader, Georgia, serif; font-size: 1.35rem; font-weight: 500; text-decoration: none; }
+  .mast-meta { margin: 0; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.78rem; }
+  .jump { position: sticky; top: 0; z-index: 4; background: rgba(243,239,230,.94); border-bottom: 1px solid var(--rule); }
+  .jump .wrap { display: flex; flex-wrap: wrap; gap: 0.35rem 1.1rem; padding: 0.55rem 0; }
+  .jump a { text-decoration: none; }
+  h1, h2, .leave h2 { font-family: Newsreader, Georgia, serif; font-weight: 500; letter-spacing: -0.025em; }
+  h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 0.96; margin: 2.2rem 0 0.85rem; max-width: 12ch; }
+  .deck, .sub, .prose { max-width: 40rem; }
+  .deck { margin: 0; font-size: 1.12rem; }
+  .leadgrid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(16rem, 0.72fr); gap: 2.5rem; margin-top: 2.2rem; }
+  .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  .steps li { position: relative; padding-left: 2.6rem; margin: 0 0 1.05rem; counter-increment: step; }
+  .steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 0.18rem; font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; color: var(--brass); }
+  .leave { border-top: 1px solid var(--ink); padding-top: 0.7rem; }
+  .leave h2 { font-size: 1.65rem; margin: 0 0 0.6rem; }
+  .leave ul { margin: 0; padding-left: 1.1rem; }
+  .leave li { margin: 0 0 0.45rem; }
+  .block { margin-top: 4rem; scroll-margin-top: 3.4rem; }
+  h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 0.45rem; }
+  .sub { margin: 0 0 1rem; }
+  .pricegrid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 1.5rem 2rem; align-items: start; }
+  #pricecfg { margin: 0; }
+  fieldset { border: 0; border-top: 1px solid var(--rule); margin: 0; padding: 0.7rem 0 0.15rem; }
+  legend, .inv-k, .inv-foot, .k, #count {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  legend { padding: 0; }
+  .choices { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.35rem 0; }
+  .choices label, .check { display: inline-flex; gap: 0.4rem; align-items: baseline; cursor: pointer; }
+  .check { display: flex; margin: 0.28rem 0; }
+  #invoice { border: 1px solid var(--ink); background: var(--form); padding: 1.05rem 1.1rem 0.9rem; }
+  .inv-k, .inv-foot { margin: 0; }
+  .inv-total { font-family: "IBM Plex Mono", monospace; font-size: clamp(2rem, 4vw, 2.7rem); letter-spacing: -0.04em; line-height: 1; margin: 0.2rem 0; }
+  .inv-sub { margin: 0.25rem 0 0; }
+  #invoice table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; }
+  #invoice td { vertical-align: top; padding: 0.5rem 0; border-top: 1px solid rgba(26,24,20,.2); font-size: 0.95rem; }
+  #invoice td span { display: block; color: var(--soft); font-size: 0.8rem; margin-top: 0.1rem; }
+  #invoice td:last-child { text-align: right; font-family: "IBM Plex Mono", monospace; white-space: nowrap; padding-left: 0.75rem; }
+  .inv-notes { margin: 0.75rem 0 0; padding-left: 1.1rem; }
+  .inv-notes li { margin: 0.3rem 0; font-size: 0.9rem; }
+  .inv-foot { margin-top: 0.75rem; text-transform: none; letter-spacing: 0; font-family: "Public Sans", sans-serif; font-size: 0.88rem; color: var(--soft); }
+  .tools { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: flex-end; margin-top: 0.4rem; }
+  #q { flex: 1 1 14rem; background: transparent; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; padding: 0.4rem 0; }
+  #filters { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; width: 100%; }
+  #filters button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 0.15rem 0; cursor: pointer; color: var(--soft); }
+  #filters button.on { color: var(--ink); border-bottom-color: var(--ink); }
+  #count { color: var(--soft); margin: 0.8rem 0 0; }
+  #empty { color: var(--soft); }
+  #empty[hidden] { display: none; }
+  .rowbtn {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2.4rem minmax(0, 1.4fr) minmax(0, 0.8fr) auto;
+    gap: 0.35rem 0.9rem;
+    align-items: baseline;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--rule);
+    padding: 0.85rem 0;
+    cursor: pointer;
+  }
+  .rowbtn:hover { background: rgba(26,24,20,.03); }
+  .num { font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; color: var(--soft); }
+  .ename { font-family: Newsreader, Georgia, serif; font-size: 1.32rem; font-weight: 500; line-height: 1.15; }
+  .ename small { display: block; margin-top: 0.1rem; font-family: "Public Sans", sans-serif; font-size: 0.78rem; font-weight: 400; color: var(--soft); }
+  .eoffer { font-family: "IBM Plex Mono", monospace; font-size: 0.82rem; }
+  .emarks { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: flex-end; }
+  .mark { font-family: "IBM Plex Mono", monospace; font-size: 0.66rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  .mark.read { color: var(--free); }
+  .mark.prior { color: var(--clay); }
+  .mark.start { color: var(--brass); }
+  .detail { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2.2rem; padding: 0.1rem 0 1.2rem 3.3rem; }
+  .detail[hidden] { display: none; }
+  .k { margin: 0 0 0.25rem; color: var(--brass); }
+  .detail p { margin: 0 0 0.75rem; }
+  .detail ul { margin: 0 0 0.75rem; padding-left: 1.1rem; }
+  .detail li { margin: 0 0 0.3rem; }
+  .prose p { margin: 0 0 0.85rem; }
+  footer { margin-top: 4rem; border-top: 1px solid var(--ink); padding: 1.1rem 0 2.4rem; color: var(--soft); font-size: 0.92rem; }
+  footer p { margin: 0.25rem 0; max-width: 42rem; }
+  @media (max-width: 860px) {
+    .leadgrid, .pricegrid, .detail { grid-template-columns: 1fr; }
+    .detail { padding-left: 0; }
+    .rowbtn { grid-template-columns: 2.2rem minmax(0, 1fr); }
+    .eoffer, .emarks { grid-column: 2; }
+    .emarks { justify-content: flex-start; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding-left: 1rem; padding-right: 1rem; }
+    .mast-in { flex-direction: column; align-items: flex-start; gap: 0.15rem; }
+    h1 { margin-top: 1.6rem; }
+  }
+  @media print {
+    .jump, .tools { display: none !important; }
+    .detail { display: grid !important; }
+    body { background: #fff; }
+    #invoice { background: #fff; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
-<body>
-<header>
-  <h1>Nonprofit AI Tools Directory</h1>
-  <p>Verified free and discounted AI tools for registered nonprofits. Search, filter, and claim offers with official links.</p>
-  <div class="last-updated">Prices last checked: November 2026 · Always verify on the provider’s site before applying</div>
+<body id="top">
+<a class="skip" href="#price">Skip to the price</a>
+<header class="mast">
+  <div class="wrap mast-in">
+    <a class="brand" href="#top">Nonprofit AI desk</a>
+    <p class="mast-meta">Reading 1 December 2026</p>
+  </div>
 </header>
-
-<div class="controls">
-  <input type="search" id="search" placeholder="Search tools (ChatGPT, Canva, Claude…)">
-  <div class="filters" id="filters">
-    <button data-filter="all" class="active">All</button>
-    <button data-filter="free">Free</button>
-    <button data-filter="discount">Discounted</button>
-    <button data-filter="assistants">Assistants</button>
-    <button data-filter="design">Design</button>
-    <button data-filter="voice">Voice</button>
-    <button data-filter="productivity">Productivity</button>
+<nav class="jump" aria-label="On this page">
+  <div class="wrap">
+    <a href="#order">Order</a>
+    <a href="#price">Price a year</a>
+    <a href="#index">Index</a>
+    <a href="#rollout">Before staff</a>
+    <a href="#method">How this was read</a>
   </div>
-</div>
+</nav>
+<main class="wrap">
+  <h1>Pay for one assistant.</h1>
+  <p class="deck">A desk for the person who has to explain the AI bill. The published price, the exclusion in the same row, and a year of arithmetic for a staff you actually have.</p>
 
-<main>
-  <div class="note">
-    Most offers require nonprofit verification via <strong>Goodstack</strong> (formerly Percent). Eligibility is typically registered 501(c)(3) or equivalent. Prices and terms change — confirm on the official page before committing.
+  <div class="leadgrid" id="order">
+    <ol class="steps">
+      <li>Write the rule before the purchase. What may be pasted, what may not, and who signs a grant the model drafted. Compass Pro Bono publishes a policy template and roadmap questions. Use those.</li>
+      <li>If you qualify, take the free Google Workspace edition. Mail, files, the Gemini app, and Gemini Notebook, up to 2,000 users. That is not Gemini inside every document.</li>
+      <li>Buy one assistant. Claude Team if the work is files, grants, and code. ChatGPT Business Standard if the team is already there. Not both in the first month. Not Plus, and not Pro.</li>
+      <li>Take Canva's one free team of 50, and Microsoft 365 Business Basic if Microsoft accepts you. Basic includes Copilot Chat. The add-on at $25.50 is a different product.</li>
+      <li>Then one meeting tool, or one CRM, or one automation grant, for a job you can name this week. Salesforce's ten licenses are a project. Make's free year ends.</li>
+    </ol>
+    <aside class="leave">
+      <h2>Leave it</h2>
+      <ul>
+        <li>A second paid assistant in month one.</li>
+        <li>Copilot at $25.50 before Copilot Chat has been used.</li>
+        <li>A personal Plus plan, called the nonprofit rate.</li>
+        <li>A twelve-month grant entered as a permanent zero.</li>
+        <li>GitHub Copilot. The nonprofit plan does not include it.</li>
+        <li>Airtable's AI on the discounted plan, until the current article says otherwise.</li>
+        <li>Two meeting recorders for the same staff.</li>
+      </ul>
+    </aside>
   </div>
-  <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" style="display:none;">No tools match your search.</div>
-</main>
 
-<footer>
-  Built as an open directory for nonprofits. Data compiled from official vendor pages and verified nonprofit pricing sources (November 2026). Not affiliated with any listed company.
-</footer>
+  <section class="block" id="price">
+    <h2>One year, if they say yes</h2>
+    <p class="sub">Zeros still require an approval. Taxes, implementation, and overages are not in the figure. Where a commercial list price is shown, the note says so. The nonprofit page did not print it.</p>
+    <div class="pricegrid">
+      <form id="pricecfg">
+        <fieldset>
+          <legend>People</legend>
+          <div class="choices">
+            <label><input type="radio" name="seats" value="2"> 2</label>
+            <label><input type="radio" name="seats" value="5"> 5</label>
+            <label><input type="radio" name="seats" value="10" checked> 10</label>
+            <label><input type="radio" name="seats" value="25"> 25</label>
+            <label><input type="radio" name="seats" value="50"> 50</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Paid assistant</legend>
+          <div class="choices">
+            <label><input type="radio" name="assistant" value="none"> None</label>
+            <label><input type="radio" name="assistant" value="claude" checked> Claude</label>
+            <label><input type="radio" name="assistant" value="chatgpt"> ChatGPT</label>
+            <label><input type="radio" name="assistant" value="both"> Both</label>
+          </div>
+          <label class="check"><input type="checkbox" name="lmic"> Claude's $3 rate, only if Anthropic lists your country</label>
+        </fieldset>
+        <fieldset>
+          <legend>Microsoft 365</legend>
+          <div class="choices">
+            <label><input type="radio" name="office" value="none"> None</label>
+            <label><input type="radio" name="office" value="basic" checked> Basic grant</label>
+            <label><input type="radio" name="office" value="premium"> Premium</label>
+          </div>
+          <label class="check"><input type="checkbox" name="copilot"> Copilot add-on, $25.50</label>
+        </fieldset>
+        <fieldset>
+          <legend>Also</legend>
+          <div class="choices">
+            <label><input type="radio" name="workspace" value="free" checked> Workspace free</label>
+            <label><input type="radio" name="workspace" value="standard"> Standard</label>
+            <label><input type="radio" name="workspace" value="plus"> Plus</label>
+          </div>
+          <label class="check"><input type="checkbox" name="canva" checked> Canva nonprofit team</label>
+        </fieldset>
+      </form>
+      <div id="invoice" aria-live="polite"></div>
+    </div>
+  </section>
 
-<script>
-const tools = [
-  {
-    name: "ChatGPT Business (OpenAI)",
-    badge: "discount",
-    badgeText: "~60% off",
-    price: "$8 / user / mo (annual)",
-    normal: "$20–25 / user / mo",
-    category: "assistants",
-    verification: "Goodstack",
-    eligibility: "Verified nonprofits. Minimum 2 seats. Business Standard seats only (Premium not discounted). Enterprise up to 75% off via sales.",
-    link: "https://help.openai.com/en/articles/9101440-openai-for-nonprofits",
-    notes: "Discount applies at checkout after Goodstack verification."
-  },
-  {
-    name: "Claude Team (Anthropic)",
-    badge: "discount",
-    badgeText: "~60% off",
-    price: "$8 / user / mo",
-    normal: "$20–25 / user / mo",
-    category: "assistants",
-    verification: "Goodstack (2–3 min)",
-    eligibility: "Verified nonprofits. Min 2 seats. $3/user/mo in low- and middle-income countries. Includes Claude Code.",
-    link: "https://www.anthropic.com/news/claude-for-nonprofits",
-    notes: "Enterprise pricing via sales."
-  },
-  {
-    name: "Google Workspace + Gemini",
-    badge: "free",
-    badgeText: "Free",
-    price: "$0 (Workspace for Nonprofits)",
-    normal: "Paid plans from $14/user",
-    category: "assistants",
-    verification: "Goodstack (2–14 days)",
-    eligibility: "Registered nonprofits. Includes Gemini app + Gemini Notebook / NotebookLM. Higher Business/Enterprise plans 70–75% off.",
-    link: "https://www.google.com/nonprofits/offerings/workspace/",
-    notes: "Full Gemini in Docs/Gmail requires higher paid tier."
-  },
-  {
-    name: "Microsoft 365 Business Basic + Copilot Chat",
-    badge: "free",
-    badgeText: "Free",
-    price: "$0 up to 300 users",
-    normal: "Paid Microsoft 365 plans",
-    category: "productivity",
-    verification: "Microsoft Nonprofits / Goodstack or TechSoup",
-    eligibility: "Eligible nonprofits. Includes Copilot Chat at no extra charge. Desktop Office apps not included on free Basic.",
-    link: "https://www.microsoft.com/en-us/nonprofits/microsoft-365",
-    notes: "Microsoft 365 Copilot add-on is separate (~$25.50/user/mo, 15% off)."
-  },
-  {
-    name: "Microsoft 365 Copilot (add-on)",
-    badge: "discount",
-    badgeText: "15% off",
-    price: "$25.50 / user / mo (annual)",
-    normal: "$30 / user / mo",
-    category: "assistants",
-    verification: "Microsoft Nonprofits",
-    eligibility: "Requires qualifying Microsoft 365 license. Copilot Chat is free with eligible plans.",
-    link: "https://www.microsoft.com/en-us/microsoft-365/copilot/pricing",
-    notes: "Full Copilot in Word, Excel, Outlook, Teams."
-  },
-  {
-    name: "Canva Pro (Nonprofits)",
-    badge: "free",
-    badgeText: "Free",
-    price: "$0 for one team (up to 50 users)",
-    normal: "~$120–144 / year Pro",
-    category: "design",
-    verification: "Goodstack + Canva review",
-    eligibility: "Registered nonprofits, NGOs, social impact orgs. All Canva Pro features + team tools. Extra seats 50% off. Includes Pro-level AI allowances (Magic Studio, etc.).",
-    link: "https://www.canva.com/canva-for-nonprofits/",
-    notes: "One team of 50. Apply from Canva account settings."
-  },
-  {
-    name: "Perplexity Enterprise",
-    badge: "discount",
-    badgeText: "25% off",
-    price: "~$30 / seat / mo (Enterprise Pro)",
-    normal: "$40 / seat / mo",
-    category: "assistants",
-    verification: "Perplexity nonprofit form",
-    eligibility: "Eligible nonprofits and education. 25% off Enterprise Pro and Max seats.",
-    link: "https://www.perplexity.ai/enterprise",
-    notes: "Confirm current pricing on official page."
-  },
-  {
-    name: "ElevenLabs Pro (Impact Program)",
-    badge: "free",
-    badgeText: "Free 12 mo",
-    price: "$0 for 12 months",
-    normal: "Paid Pro plan",
-    category: "voice",
-    verification: "ElevenLabs Impact (Goodstack-style verification)",
-    eligibility: "Registered nonprofits, especially healthcare, education, culture. Free Pro access (credits) for 12 months, renewable at discretion. One account per org.",
-    link: "https://elevenlabs.io/impact",
-    notes: "Also supports individuals with voice loss (1 Million Voices)."
-  },
-  {
-    name: "Make Pro (NGO Program)",
-    badge: "free",
-    badgeText: "Free 12 mo",
-    price: "$0 for 12 months (40k ops/mo)",
-    normal: "Paid Make Pro",
-    category: "productivity",
-    verification: "Make NGO program",
-    eligibility: "Nonprofits / NGOs. Free Pro for 12 months with 40,000 operations/month.",
-    link: "https://www.make.com/en/nonprofits",
-    notes: "Automation platform with AI features."
-  },
-  {
-    name: "Notion",
-    badge: "discount",
-    badgeText: "50% off",
-    price: "50% off Plus / Business",
-    normal: "Standard Notion pricing",
-    category: "productivity",
-    verification: "Notion nonprofit form",
-    eligibility: "Registered nonprofits. 50% discount. Note: full Notion AI may require Business plan.",
-    link: "https://www.notion.so/nonprofits",
-    notes: "Confirm which AI features are included."
-  },
-  {
-    name: "Zapier",
-    badge: "discount",
-    badgeText: "15% off",
-    price: "15% off paid plans",
-    normal: "Standard Zapier pricing",
-    category: "productivity",
-    verification: "Zapier for non-profits",
-    eligibility: "Nonprofits. 15% discount on paid plans. Pay-per-task AI usage may bill at full price.",
-    link: "https://zapier.com/non-profits",
-    notes: "Check AI task billing carefully."
-  }
-];
-
-const grid = document.getElementById('grid');
-const empty = document.getElementById('empty');
-const searchInput = document.getElementById('search');
-let currentFilter = 'all';
-
-function render(list) {
-  grid.innerHTML = '';
-  if (list.length === 0) {
-    empty.style.display = 'block';
-    return;
-  }
-  empty.style.display = 'none';
-  list.forEach(t => {
-    const card = document.createElement('article');
-    card.className = 'card';
-    card.innerHTML = `
-      <div class="card-header">
-        <h2>${t.name}</h2>
-        <span class="badge ${t.badge}">${t.badgeText}</span>
+  <section class="block" id="index">
+    <h2>The index</h2>
+    <p class="sub">Open a row. Prior means the figure is from 25 November 2026 and was not re-opened for this edition. Do not budget it until you open the link. Press / to search.</p>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search a vendor, an exclusion, a price" aria-label="Search the desk">
+      <div id="filters" role="group" aria-label="Filter">
+        <button type="button" data-job="all" class="on">All</button>
+        <button type="button" data-job="assistant">Assistants</button>
+        <button type="button" data-job="office">Office</button>
+        <button type="button" data-job="design">Design</button>
+        <button type="button" data-job="meetings">Meetings</button>
+        <button type="button" data-job="work">Work</button>
+        <button type="button" data-job="automate">Automation</button>
+        <button type="button" data-job="audience">Audience</button>
+        <button type="button" data-job="build">Build</button>
+        <button type="button" data-job="check">Prior readings</button>
       </div>
-      <div class="price">${t.price}</div>
-      <div class="normal">Normal: ${t.normal}</div>
-      <div class="meta"><strong>Verify:</strong> ${t.verification}</div>
-      <div class="meta"><strong>Eligibility:</strong> ${t.eligibility}</div>
-      ${t.notes ? `<div class="meta">${t.notes}</div>` : ''}
-      <a href="${t.link}" target="_blank" rel="noopener">Official offer →</a>
-    `;
-    grid.appendChild(card);
-  });
-}
+    </div>
+    <p id="count"></p>
+    <div id="index-body"></div>
+    <p id="empty" hidden>Nothing on the desk matches that. Try a vendor name, or clear the search.</p>
+  </section>
 
-function applyFilters() {
-  const q = searchInput.value.toLowerCase().trim();
-  let filtered = tools.filter(t => {
-    const matchesSearch = !q || t.name.toLowerCase().includes(q) || t.eligibility.toLowerCase().includes(q) || t.notes.toLowerCase().includes(q);
-    const matchesFilter = currentFilter === 'all' ||
-      (currentFilter === 'free' && t.badge === 'free') ||
-      (currentFilter === 'discount' && t.badge === 'discount') ||
-      t.category === currentFilter;
-    return matchesSearch && matchesFilter;
-  });
-  render(filtered);
-}
+  <section class="block" id="rollout">
+    <h2>Before you hand this to staff</h2>
+    <div class="prose">
+      <p>The price is the easy part. The argument is whether people trust the tool, and whether leadership will say what may not be pasted into it.</p>
+      <p>Compass Pro Bono publishes that half. The shelf is run by Remy Reya, Director of AI and Thought Leadership: a staff policy template, roadmap questions, and platform guidance from their own rollout. Compass reports that staff took back about 10 to 12 hours a week, per person. That is their figure, not a promise for yours. The same page points at NTEN, Fast Forward, and TechSoup. This desk does not rewrite them.</p>
+      <p>Compass names the tools their staff use: ChatGPT, Perplexity, Claude, Gemini, and Bliro for meeting notes. They offer a Bliro referral. A referral is not a published nonprofit schedule, so it is not priced here.</p>
+      <p><a href="https://compassprobono.org/ai/">Compass Pro Bono, AI resources</a><br>
+      <a href="https://compassprobono.org/staff/remy-reya/">Remy Reya</a><br>
+      <a href="https://www.techsoup.org/">TechSoup</a><br>
+      <a href="https://goodstack.org/">Goodstack</a></p>
+      <p>Not affiliated with Compass Pro Bono, or with any vendor in the index.</p>
+    </div>
+  </section>
 
-searchInput.addEventListener('input', applyFilters);
-document.querySelectorAll('.filters button').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    currentFilter = btn.dataset.filter;
-    applyFilters();
-  });
-});
-
-applyFilters();
-</script>
+  <section class="block" id="method">
+    <h2>How this was read</h2>
+    <div class="prose">
+      <p>Rows marked 1 Dec were checked against the vendor's own page on 1 December 2026. Where the page only supports part of a sentence, the row says which part. Zoom's Cares page now points at TechSoup and does not restate the 50 percent figure that was circulating in November. Perplexity's nonprofit cut is Enterprise, not consumer Pro.</p>
+      <p>Rows marked Prior come from a 25 November 2026 reading of the vendor pages, the same date and links published in James Graham's nonprofit technology field guide. If a roundup and the vendor disagreed, the vendor won.</p>
+      <p>Checkout wins. Goodstack, Microsoft, TechSoup, and the vendor can still say no. Hospitals, schools, houses of worship, and private foundations are excluded often enough that 501(c)(3) is not a universal key.</p>
+      <p>Corrections: <a href="https://github.com/devarshan/nonprofit-ai-tools/issues">open an issue</a> with the vendor page and the date you saw it.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Nonprofit AI desk. Set in Newsreader, Public Sans, and IBM Plex Mono. No account, no newsletter, no affiliate links.</p>
+    <p>Devarshan Patel. Last reading 1 December 2026.</p>
+  </div>
+</footer>
+<script src="desk.js"></script>
 </body>
 </html>
