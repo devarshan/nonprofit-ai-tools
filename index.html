@@ -124,6 +124,9 @@
   .prose p { margin: 0 0 0.85rem; }
   footer { margin-top: 4rem; border-top: 1px solid var(--ink); padding: 1.1rem 0 2.4rem; color: var(--soft); font-size: 0.92rem; }
   footer p { margin: 0.25rem 0; max-width: 42rem; }
+  #closed-list { margin: 0.6rem 0 0; padding: 0; list-style: none; max-width: 44rem; }
+  #closed-list li { border-top: 1px solid var(--rule); padding: 0.55rem 0; }
+  #order, #price, #index, #closed, #rollout, #method { scroll-margin-top: 4.75rem; }
   @media (max-width: 860px) {
     .leadgrid, .pricegrid, .detail { grid-template-columns: 1fr; }
     .detail { padding-left: 0; }
@@ -135,6 +138,7 @@
     .wrap { padding-left: 1rem; padding-right: 1rem; }
     .mast-in { flex-direction: column; align-items: flex-start; gap: 0.15rem; }
     h1 { margin-top: 1.6rem; }
+    #order, #price, #index, #closed, #rollout, #method { scroll-margin-top: 7.25rem; }
   }
   @media print {
     .jump, .tools { display: none !important; }
@@ -158,6 +162,7 @@
     <a href="#order">Order</a>
     <a href="#price">Price a year</a>
     <a href="#index">Index</a>
+    <a href="#closed">Closed doors</a>
     <a href="#rollout">Before staff</a>
     <a href="#method">How this was read</a>
   </div>
@@ -169,10 +174,10 @@
   <div class="leadgrid" id="order">
     <ol class="steps">
       <li>Write the rule before the purchase. What may be pasted, what may not, and who signs a grant the model drafted. Compass Pro Bono publishes a policy template and roadmap questions. Use those.</li>
-      <li>If you qualify, take the free Google Workspace edition. Mail, files, the Gemini app, and Gemini Notebook, up to 2,000 users. That is not Gemini inside every document.</li>
+      <li>If you qualify, take the free Google Workspace edition. It is $0, up to 2,000 users: mail, files, and Meet. Check the plan table before you treat the Gemini app or NotebookLM as included. A November field guide says they are. That is still not Gemini inside every document.</li>
       <li>Buy one assistant. Claude Team if the work is files, grants, and code. ChatGPT Business Standard if the team is already there. Not both in the first month. Not Plus, and not Pro.</li>
       <li>Take Canva's one free team of 50, and Microsoft 365 Business Basic if Microsoft accepts you. Basic includes Copilot Chat. The add-on at $25.50 is a different product.</li>
-      <li>Then one meeting tool, or one CRM, or one automation grant, for a job you can name this week. Salesforce's ten licenses are a project. Make's free year ends.</li>
+      <li>Then one meeting tool, or one CRM, or one automation grant, for a job you can name this week. A November field guide cited ten donated Salesforce licenses. That is a project, not a database. Make's free year ends.</li>
     </ol>
     <aside class="leave">
       <h2>Leave it</h2>
@@ -182,7 +187,7 @@
         <li>A personal Plus plan, called the nonprofit rate.</li>
         <li>A twelve-month grant entered as a permanent zero.</li>
         <li>GitHub Copilot. The nonprofit plan does not include it.</li>
-        <li>Airtable's AI on the discounted plan, until the current article says otherwise.</li>
+        <li>Airtable's AI on the discounted plan. The current article says it cannot be added.</li>
         <li>Two meeting recorders for the same staff.</li>
       </ul>
     </aside>
@@ -257,6 +262,12 @@
     <p id="count"></p>
     <div id="index-body"></div>
     <p id="empty" hidden>Nothing on the desk matches that. Try a vendor name, or clear the search.</p>
+  </section>
+
+  <section class="block" id="closed">
+    <h2>Closed doors</h2>
+    <p class="sub">People ask. These were not a public nonprofit program in a November 2026 review. A missing discount is not a secret one.</p>
+    <ul id="closed-list"></ul>
   </section>
 
   <section class="block" id="rollout">
