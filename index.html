@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nonprofit AI Tools Directory — Free & Discounted Pricing 2026</title>
+<meta name="description" content="Searchable directory of AI tools with verified free or discounted pricing for nonprofits. ChatGPT, Claude, Gemini, Canva, Microsoft Copilot and more. Updated November 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --accent: #0d9488;
+    --accent-light: #ccfbf1;
+    --free: #059669;
+    --discount: #d97706;
+    --border: #e2e8f0;
+    --shadow: 0 1px 3px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.04);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  header { background: linear-gradient(135deg, #0f766e 0%, #115e59 100%); color: white; padding: 3rem 1.5rem 2.5rem; text-align: center; }
+  header h1 { margin: 0 0 .5rem; font-size: 2.25rem; font-weight: 700; }
+  header p { margin: 0 auto; max-width: 640px; opacity: .92; font-size: 1.1rem; }
+  .last-updated { margin-top: 1rem; font-size: .85rem; opacity: .75; }
+  .controls { position: sticky; top: 0; z-index: 10; background: rgba(248,250,252,.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: center; }
+  input[type="search"] { flex: 1; min-width: 220px; max-width: 420px; padding: .65rem 1rem; border: 1px solid var(--border); border-radius: 999px; font-size: 1rem; outline: none; }
+  input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-light); }
+  .filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .filters button { padding: .4rem .9rem; border: 1px solid var(--border); background: white; border-radius: 999px; cursor: pointer; font-size: .875rem; color: var(--muted); }
+  .filters button.active, .filters button:hover { background: var(--accent); color: white; border-color: var(--accent); }
+  main { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.35rem; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+  .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: .75rem; }
+  .card h2 { margin: 0; font-size: 1.25rem; font-weight: 600; }
+  .badge { font-size: .7rem; font-weight: 600; padding: .2rem .55rem; border-radius: 999px; text-transform: uppercase; letter-spacing: .03em; }
+  .badge.free { background: #d1fae5; color: var(--free); }
+  .badge.discount { background: #fef3c7; color: var(--discount); }
+  .price { font-size: 1.35rem; font-weight: 700; color: var(--accent); margin: .25rem 0; }
+  .normal { font-size: .85rem; color: var(--muted); text-decoration: line-through; }
+  .meta { font-size: .875rem; color: var(--muted); margin: .5rem 0; }
+  .meta strong { color: var(--text); }
+  .card a { display: inline-block; margin-top: auto; padding: .55rem 1rem; background: var(--accent); color: white; text-decoration: none; border-radius: 8px; font-size: .9rem; font-weight: 500; text-align: center; }
+  .card a:hover { background: #0f766e; }
+  .note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 1rem 1.25rem; margin-bottom: 2rem; font-size: .9rem; color: #92400e; }
+  footer { text-align: center; padding: 2rem 1rem; color: var(--muted); font-size: .85rem; }
+  .empty { text-align: center; padding: 3rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Nonprofit AI Tools Directory</h1>
+  <p>Verified free and discounted AI tools for registered nonprofits. Search, filter, and claim offers with official links.</p>
+  <div class="last-updated">Prices last checked: November 2026 · Always verify on the provider’s site before applying</div>
+</header>
+
+<div class="controls">
+  <input type="search" id="search" placeholder="Search tools (ChatGPT, Canva, Claude…)">
+  <div class="filters" id="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="free">Free</button>
+    <button data-filter="discount">Discounted</button>
+    <button data-filter="assistants">Assistants</button>
+    <button data-filter="design">Design</button>
+    <button data-filter="voice">Voice</button>
+    <button data-filter="productivity">Productivity</button>
+  </div>
+</div>
+
+<main>
+  <div class="note">
+    Most offers require nonprofit verification via <strong>Goodstack</strong> (formerly Percent). Eligibility is typically registered 501(c)(3) or equivalent. Prices and terms change — confirm on the official page before committing.
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none;">No tools match your search.</div>
+</main>
+
+<footer>
+  Built as an open directory for nonprofits. Data compiled from official vendor pages and verified nonprofit pricing sources (November 2026). Not affiliated with any listed company.
+</footer>
+
+<script>
+const tools = [
+  {
+    name: "ChatGPT Business (OpenAI)",
+    badge: "discount",
+    badgeText: "~60% off",
+    price: "$8 / user / mo (annual)",
+    normal: "$20–25 / user / mo",
+    category: "assistants",
+    verification: "Goodstack",
+    eligibility: "Verified nonprofits. Minimum 2 seats. Business Standard seats only (Premium not discounted). Enterprise up to 75% off via sales.",
+    link: "https://help.openai.com/en/articles/9101440-openai-for-nonprofits",
+    notes: "Discount applies at checkout after Goodstack verification."
+  },
+  {
+    name: "Claude Team (Anthropic)",
+    badge: "discount",
+    badgeText: "~60% off",
+    price: "$8 / user / mo",
+    normal: "$20–25 / user / mo",
+    category: "assistants",
+    verification: "Goodstack (2–3 min)",
+    eligibility: "Verified nonprofits. Min 2 seats. $3/user/mo in low- and middle-income countries. Includes Claude Code.",
+    link: "https://www.anthropic.com/news/claude-for-nonprofits",
+    notes: "Enterprise pricing via sales."
+  },
+  {
+    name: "Google Workspace + Gemini",
+    badge: "free",
+    badgeText: "Free",
+    price: "$0 (Workspace for Nonprofits)",
+    normal: "Paid plans from $14/user",
+    category: "assistants",
+    verification: "Goodstack (2–14 days)",
+    eligibility: "Registered nonprofits. Includes Gemini app + Gemini Notebook / NotebookLM. Higher Business/Enterprise plans 70–75% off.",
+    link: "https://www.google.com/nonprofits/offerings/workspace/",
+    notes: "Full Gemini in Docs/Gmail requires higher paid tier."
+  },
+  {
+    name: "Microsoft 365 Business Basic + Copilot Chat",
+    badge: "free",
+    badgeText: "Free",
+    price: "$0 up to 300 users",
+    normal: "Paid Microsoft 365 plans",
+    category: "productivity",
+    verification: "Microsoft Nonprofits / Goodstack or TechSoup",
+    eligibility: "Eligible nonprofits. Includes Copilot Chat at no extra charge. Desktop Office apps not included on free Basic.",
+    link: "https://www.microsoft.com/en-us/nonprofits/microsoft-365",
+    notes: "Microsoft 365 Copilot add-on is separate (~$25.50/user/mo, 15% off)."
+  },
+  {
+    name: "Microsoft 365 Copilot (add-on)",
+    badge: "discount",
+    badgeText: "15% off",
+    price: "$25.50 / user / mo (annual)",
+    normal: "$30 / user / mo",
+    category: "assistants",
+    verification: "Microsoft Nonprofits",
+    eligibility: "Requires qualifying Microsoft 365 license. Copilot Chat is free with eligible plans.",
+    link: "https://www.microsoft.com/en-us/microsoft-365/copilot/pricing",
+    notes: "Full Copilot in Word, Excel, Outlook, Teams."
+  },
+  {
+    name: "Canva Pro (Nonprofits)",
+    badge: "free",
+    badgeText: "Free",
+    price: "$0 for one team (up to 50 users)",
+    normal: "~$120–144 / year Pro",
+    category: "design",
+    verification: "Goodstack + Canva review",
+    eligibility: "Registered nonprofits, NGOs, social impact orgs. All Canva Pro features + team tools. Extra seats 50% off. Includes Pro-level AI allowances (Magic Studio, etc.).",
+    link: "https://www.canva.com/canva-for-nonprofits/",
+    notes: "One team of 50. Apply from Canva account settings."
+  },
+  {
+    name: "Perplexity Enterprise",
+    badge: "discount",
+    badgeText: "25% off",
+    price: "~$30 / seat / mo (Enterprise Pro)",
+    normal: "$40 / seat / mo",
+    category: "assistants",
+    verification: "Perplexity nonprofit form",
+    eligibility: "Eligible nonprofits and education. 25% off Enterprise Pro and Max seats.",
+    link: "https://www.perplexity.ai/enterprise",
+    notes: "Confirm current pricing on official page."
+  },
+  {
+    name: "ElevenLabs Pro (Impact Program)",
+    badge: "free",
+    badgeText: "Free 12 mo",
+    price: "$0 for 12 months",
+    normal: "Paid Pro plan",
+    category: "voice",
+    verification: "ElevenLabs Impact (Goodstack-style verification)",
+    eligibility: "Registered nonprofits, especially healthcare, education, culture. Free Pro access (credits) for 12 months, renewable at discretion. One account per org.",
+    link: "https://elevenlabs.io/impact",
+    notes: "Also supports individuals with voice loss (1 Million Voices)."
+  },
+  {
+    name: "Make Pro (NGO Program)",
+    badge: "free",
+    badgeText: "Free 12 mo",
+    price: "$0 for 12 months (40k ops/mo)",
+    normal: "Paid Make Pro",
+    category: "productivity",
+    verification: "Make NGO program",
+    eligibility: "Nonprofits / NGOs. Free Pro for 12 months with 40,000 operations/month.",
+    link: "https://www.make.com/en/nonprofits",
+    notes: "Automation platform with AI features."
+  },
+  {
+    name: "Notion",
+    badge: "discount",
+    badgeText: "50% off",
+    price: "50% off Plus / Business",
+    normal: "Standard Notion pricing",
+    category: "productivity",
+    verification: "Notion nonprofit form",
+    eligibility: "Registered nonprofits. 50% discount. Note: full Notion AI may require Business plan.",
+    link: "https://www.notion.so/nonprofits",
+    notes: "Confirm which AI features are included."
+  },
+  {
+    name: "Zapier",
+    badge: "discount",
+    badgeText: "15% off",
+    price: "15% off paid plans",
+    normal: "Standard Zapier pricing",
+    category: "productivity",
+    verification: "Zapier for non-profits",
+    eligibility: "Nonprofits. 15% discount on paid plans. Pay-per-task AI usage may bill at full price.",
+    link: "https://zapier.com/non-profits",
+    notes: "Check AI task billing carefully."
+  }
+];
+
+const grid = document.getElementById('grid');
+const empty = document.getElementById('empty');
+const searchInput = document.getElementById('search');
+let currentFilter = 'all';
+
+function render(list) {
+  grid.innerHTML = '';
+  if (list.length === 0) {
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+  list.forEach(t => {
+    const card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = `
+      <div class="card-header">
+        <h2>${t.name}</h2>
+        <span class="badge ${t.badge}">${t.badgeText}</span>
+      </div>
+      <div class="price">${t.price}</div>
+      <div class="normal">Normal: ${t.normal}</div>
+      <div class="meta"><strong>Verify:</strong> ${t.verification}</div>
+      <div class="meta"><strong>Eligibility:</strong> ${t.eligibility}</div>
+      ${t.notes ? `<div class="meta">${t.notes}</div>` : ''}
+      <a href="${t.link}" target="_blank" rel="noopener">Official offer →</a>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function applyFilters() {
+  const q = searchInput.value.toLowerCase().trim();
+  let filtered = tools.filter(t => {
+    const matchesSearch = !q || t.name.toLowerCase().includes(q) || t.eligibility.toLowerCase().includes(q) || t.notes.toLowerCase().includes(q);
+    const matchesFilter = currentFilter === 'all' ||
+      (currentFilter === 'free' && t.badge === 'free') ||
+      (currentFilter === 'discount' && t.badge === 'discount') ||
+      t.category === currentFilter;
+    return matchesSearch && matchesFilter;
+  });
+  render(filtered);
+}
+
+searchInput.addEventListener('input', applyFilters);
+document.querySelectorAll('.filters button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    applyFilters();
+  });
+});
+
+applyFilters();
+</script>
+</body>
+</html>
