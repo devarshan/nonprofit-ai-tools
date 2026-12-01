@@ -1,16 +1,9 @@
-# The nonprofit AI desk
+# Nonprofit AI prices
 
-What a registered nonprofit should pay for, what it can claim, and what the discount leaves out.
+What a registered nonprofit is charged, who qualifies, and what the discount does not cover.
 
 Live: https://devarshan.github.io/nonprofit-ai-tools
 
-## What it does
+Nineteen programs were read on the vendor's own page on 1 December 2026. The other nineteen still use James Graham's nonprofit technology field guide from 25 November 2026, and those pages were not opened again for this edition. If a roundup and the vendor disagree, the vendor page wins.
 
-- An order of operations: one assistant, the free suites, then a tool with a job you can name
-- A year-of-cost calculator. The rates in it were read on vendor pages on 1 December 2026
-- A searchable index. Rows marked Prior were not re-opened for this edition
-- A verification packet you can take into Goodstack, Microsoft, and TechSoup
-
-`1 Dec` on a row means the price was read on the provider's site that day. `Prior` means the figure comes from a public field guide dated 25 November 2026. If the two disagree, the vendor page wins.
-
-Not affiliated with Compass Pro Bono, Goodstack, TechSoup, or any listed company.
+Not affiliated with Compass Pro Bono, Goodstack, TechSoup, or any company in the list.
