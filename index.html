@@ -64,14 +64,18 @@
     align-items: baseline;
     padding: 0.9rem 0 0.75rem;
   }
-  .brand {
-    color: var(--ink);
+  h1.brand {
+    margin: 0;
     font-size: 1.2rem;
     font-weight: 700;
-    text-decoration: none;
     letter-spacing: -0.02em;
+    line-height: 1.2;
   }
-  .brand:hover { color: var(--ink); }
+  h1.brand a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+  h1.brand a:hover { color: var(--ink); }
   .mast-meta {
     margin: 0;
     font-family: "IBM Plex Mono", ui-monospace, monospace;
@@ -338,7 +342,7 @@
 <header class="mast">
   <div class="wrap">
     <div class="mast-in">
-      <a class="brand" href="#top">Nonprofit AI prices</a>
+      <h1 class="brand"><a href="#top">Nonprofit AI prices</a></h1>
       <p class="mast-meta">Devarshan Patel, 1 December 2026</p>
     </div>
     <p class="lede">I opened the public nonprofit pages on 1 December 2026 and wrote down the price, who they will take, and what the discount does not cover. Nineteen programs below were open that day. The other nineteen still use James Graham's field guide from 25 November 2026, and I did not reopen them. If a roundup and the vendor page disagree, keep the vendor page. Nothing here is an approval. Goodstack, Microsoft, TechSoup, or the company can still say no.</p>
