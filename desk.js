@@ -950,7 +950,10 @@
         "aria-controls": item.id + "-d",
       }, [
         el("span", { class: "num" }, item.n),
-        el("span", { class: "ename" }, [item.name, el("small", null, item.vendor)]),
+        el("span", { class: "result" }, [
+          el("span", { class: "vendor" }, item.vendor),
+          el("span", { class: "ename" }, item.name),
+        ]),
         el("span", { class: "offer" }, item.offer),
         el("span", { class: "when" }, item.read ? "1 Dec 2026" : "25 Nov 2026"),
       ]);
