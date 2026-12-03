@@ -122,11 +122,13 @@
     color: var(--ink);
   }
   .sub { max-width: 42rem; margin: 0 0 16px; text-wrap: pretty; }
+  .block, .entry {
+    scroll-margin-top: 4.25rem;
+  }
   .block {
     padding-top: 28px;
     margin-top: 8px;
     border-top: 1px solid var(--line);
-    scroll-margin-top: 4.25rem;
   }
   .split {
     display: grid;
@@ -207,6 +209,78 @@
   }
   .inv-notes, .inv-feet { margin: 12px 0 0; padding-left: 18px; font-size: 14px; color: var(--muted); }
   .inv-notes li, .inv-feet li { margin: 6px 0; }
+  .inv-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+  }
+  .packet-btn {
+    background: #fff;
+    border: 1px solid var(--outline);
+    border-radius: 999px;
+    min-height: 36px;
+    padding: 0 14px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--blue);
+    white-space: nowrap;
+  }
+  .packet-btn:hover { background: #f1f3f4; }
+  .packet-btn.secondary { color: var(--ink); margin-top: 12px; }
+  .inv-actions { margin: 12px 0 0; }
+  .jobs {
+    display: grid;
+    gap: 0;
+    margin-top: 8px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .jobrow {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(8rem, 0.85fr) minmax(0, 1.35fr) minmax(0, 1.2fr) auto;
+    gap: 8px 16px;
+    align-items: start;
+    text-align: left;
+    background: #fff;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 14px 16px;
+    cursor: pointer;
+  }
+  .jobrow:last-child { border-bottom: 0; }
+  .jobrow:hover { background: var(--wash); }
+  .job-name { font-size: 15px; font-weight: 500; }
+  .job-tool { font-size: 14px; color: var(--ink); }
+  .job-tool small { display: block; margin-top: 2px; color: var(--meta); font-size: 12px; }
+  .job-miss { font-size: 13px; color: var(--muted); text-wrap: pretty; }
+  .job-go {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 500;
+    align-self: center;
+  }
+  .offer-box {
+    max-width: 40rem;
+  }
+  .offer-box p { margin: 0 0 12px; text-wrap: pretty; }
+  .offer-box a.profile {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    margin-top: 4px;
+    padding: 0 16px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .offer-box a.profile:hover { background: #0842a0; color: #fff; }
   .tools { margin-top: 4px; }
   .search {
     display: block;
@@ -333,16 +407,19 @@
     .detail { grid-template-columns: 1fr; margin-left: 0; margin-right: 0; }
     .rowbtn { grid-template-columns: 1.75rem minmax(0, 1fr); align-items: start; }
     .offer, .when { grid-column: 2; text-align: left; }
+    .jobrow { grid-template-columns: 1fr; gap: 4px; }
+    .job-go { align-self: start; }
   }
   @media (max-width: 560px) {
     .wrap { padding-left: 16px; padding-right: 16px; }
     .mast-in { align-items: flex-start; flex-direction: column; gap: 0; min-height: 0; padding: 16px 0 8px; }
   }
   @media print {
-    .jump, .tools { display: none !important; }
+    .jump, .tools, .packet-btn, .inv-actions, #offer { display: none !important; }
     .detail { display: grid !important; }
-    #invoice { position: static; background: #fff; }
+    #invoice { position: static; background: #fff; border: 1px solid #ccc; }
     .rowbtn { border-color: #ccc; }
+    body { background: #fff; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
@@ -361,9 +438,11 @@
 <nav class="jump" aria-label="On this page">
   <div class="wrap">
     <a href="#start">Where to start</a>
+    <a href="#jobs">One job</a>
     <a href="#year">Year total</a>
     <a href="#index">All programs</a>
     <a href="#policy">Paste rules</a>
+    <a href="#offer">Working together</a>
     <a href="#dates">Dates</a>
   </div>
 </nav>
@@ -392,6 +471,12 @@
     </ul>
     </div>
     </div>
+  </section>
+
+  <section class="block" id="jobs">
+    <h2>One job, one discounted tool</h2>
+    <p class="sub">Same outcome a small nonprofit staff already needs. One starting tool from the list below, with the exclusion that usually gets missed. Open the row for who qualifies and how to claim it.</p>
+    <div id="jobs-body" class="jobs"></div>
   </section>
 
   <section class="block" id="year">
@@ -511,6 +596,15 @@
     <a href="https://goodstack.org/">Goodstack</a></p>
   </section>
 
+  <section class="block" id="offer">
+    <h2>If you want help choosing the stack</h2>
+    <div class="offer-box">
+      <p>I read the vendor pages and help a registered nonprofit pick a small set: one assistant, the free suite they actually qualify for, and one tool for a job they can name this week. The point is the same outcome at the nonprofit rate, with the exclusion written down before anyone buys.</p>
+      <p>There is no account on this page, no newsletter, and no affiliate fee. If that work would help your organization, find me on LinkedIn.</p>
+      <a class="profile" href="https://www.linkedin.com/in/devarshan">Devarshan Patel on LinkedIn</a>
+    </div>
+  </section>
+
   <section class="block" id="dates">
     <h2>What the two dates mean</h2>
     <p class="sub">1 Dec 2026 means the vendor's own page was open that day. Where the page only supports part of a sentence, the row says which part. Zoom's Cares page now points at TechSoup and does not repeat the 50 percent figure that was going around in November. Perplexity's cut is on Enterprise, not on the consumer Pro plan.</p>
@@ -521,10 +615,11 @@
 </main>
 <footer>
   <div class="wrap">
-    <p>Written by Devarshan Patel. Last reading 1 December 2026. There is no account, no newsletter, and no affiliate link.</p>
+    <p>Written by Devarshan Patel. Last reading 1 December 2026. Nineteen programs were re-read that day. Nineteen still use the 25 November field guide. There is no account, no newsletter, and no affiliate link.</p>
     <p>Not affiliated with Compass Pro Bono, or with any company in the list.</p>
   </div>
 </footer>
+<script src="price.js"></script>
 <script src="desk.js"></script>
 </body>
 </html>

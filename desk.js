@@ -769,6 +769,42 @@
   ];
 
   const state = { job: "all" };
+  const money = NonprofitPrices.money;
+  const priceYear = NonprofitPrices.priceYear;
+  const packetText = NonprofitPrices.packetText;
+
+  const JOBS = [
+    {
+      job: "Draft a grant",
+      programId: "claude",
+      why: "Claude Team, $8 a seat a month after Goodstack",
+      miss: "This is a seat plan. It is not an API grant.",
+    },
+    {
+      job: "Run mail and files",
+      programId: "gworkspace",
+      why: "Google Workspace nonprofit edition, $0 up to 2,000 users",
+      miss: "The Gemini app is included. Gemini inside every Doc is not promised.",
+    },
+    {
+      job: "Design a flyer",
+      programId: "canva",
+      why: "Canva for Nonprofits, one free team of 50",
+      miss: "There is not a second free team. AI allowances still apply.",
+    },
+    {
+      job: "Record a meeting",
+      programId: "otter",
+      why: "Otter Business through TechSoup, 72% off year one",
+      miss: "Year two was not published. The figure is from 25 Nov 2026.",
+    },
+    {
+      job: "Keep a donor list",
+      programId: "salesforce",
+      why: "Salesforce Power of Us, 10 donated Nonprofit Cloud licenses",
+      miss: "The licenses do not include a migration. The figure is from 25 Nov 2026.",
+    },
+  ];
 
   function el(tag, props, kids) {
     const node = document.createElement(tag);
@@ -788,17 +824,6 @@
     return node;
   }
 
-  function money(cents) {
-    const sign = cents < 0 ? "-" : "";
-    const abs = Math.abs(Math.round(cents));
-    const dollars = Math.floor(abs / 100);
-    const rem = abs % 100;
-    const body = rem === 0
-      ? dollars.toLocaleString("en-US")
-      : dollars.toLocaleString("en-US") + "." + String(rem).padStart(2, "0");
-    return sign + "$" + body;
-  }
-
   function readCfg() {
     const data = new FormData(document.getElementById("pricecfg"));
     return {
@@ -812,86 +837,60 @@
     };
   }
 
-  function priceYear(cfg) {
-    const n = cfg.seats;
-    const lines = [];
-    const notes = [];
-    const feet = [];
-    let list = 0;
-    let hasList = false;
+  function byId(id) {
+    for (let i = 0; i < PROGRAMS.length; i += 1) {
+      if (PROGRAMS[i].id === id) return PROGRAMS[i];
+    }
+    return null;
+  }
 
-    function add(label, detail, yearCents, listCents) {
-      lines.push({ label: label, detail: detail, year: yearCents });
-      if (listCents != null) {
-        list += listCents;
-        hasList = true;
-      }
-    }
+  function openProgram(id) {
+    const entry = document.getElementById(id);
+    if (!entry) return;
+    const btn = entry.querySelector("button");
+    if (btn && btn.getAttribute("aria-expanded") !== "true") btn.click();
+    entry.scrollIntoView({ behavior: "smooth", block: "start" });
+    history.replaceState(null, "", "#" + id);
+  }
 
-    if (cfg.workspace === "free") {
-      add("Google Workspace, nonprofit edition", n + " users, if Google approves you", 0, null);
-    } else if (cfg.workspace === "standard") {
-      add("Workspace Business Standard", n + " users at $3.50, the one-year rate", 350 * n * 12, null);
-      feet.push("Standard uses the one-year rate of $3.50. Paying monthly is $4.20.");
-    } else if (cfg.workspace === "plus") {
-      add("Workspace Business Plus", n + " users at $7.40 a month, times 12", 740 * n * 12, null);
-      feet.push("Plus is $7.40 a user billed monthly, which is the rate I wrote down on 1 December 2026. I did not copy a separate one-year Plus price, so this line is $7.40 times 12. A yearly commitment could cost less.");
-    }
-
-    if (cfg.office === "basic") {
-      add("Microsoft 365 Business Basic", "Up to 300 users, includes Copilot Chat", 0, null);
-    } else if (cfg.office === "premium") {
-      add("Microsoft 365 Business Premium", n + " users at $5.50, paid yearly", 550 * n * 12, null);
-    }
-
-    if ((cfg.workspace === "standard" || cfg.workspace === "plus") && cfg.office === "premium") {
-      notes.push("This total pays for Google Workspace and for Microsoft 365. A small staff usually needs one paid office suite.");
-    }
-
-    if (cfg.copilot) {
-      if (cfg.office === "none") {
-        notes.push("Copilot at $25.50 is an add-on. It needs a Microsoft 365 plan, and none is selected.");
-      } else {
-        add("Microsoft 365 Copilot", n + " users at $25.50. Chat is already in Basic.", 2550 * n * 12, 3000 * n * 12);
-        feet.push("Copilot's $30 is the commercial list. Microsoft's page prints $25.50.");
-      }
-    }
-
-    const claudeOn = cfg.assistant === "claude" || cfg.assistant === "both";
-    const chatOn = cfg.assistant === "chatgpt" || cfg.assistant === "both";
-    if (claudeOn) {
-      const rate = cfg.lmic ? 3 : 8;
-      add("Claude Team", n + " seats at $" + rate + ". Includes Claude Code.", rate * 100 * n * 12, 20 * 100 * n * 12);
-      feet.push(cfg.lmic
-        ? "Claude at $3 applies only if Anthropic lists the country. The $20 beside it is the ordinary Team annual price, which the nonprofit page does not print."
-        : "Claude's $20 is the ordinary Team annual price. The nonprofit page prints $8, and $3 if the country is on their list.");
-    }
-    if (chatOn) {
-      add("ChatGPT Business", n + " Standard seats at $8, billed annually.", 8 * 100 * n * 12, 20 * 100 * n * 12);
-      feet.push("ChatGPT's $20 is the ordinary Business annual price. OpenAI prints $8 if you pay for the year, and $10 if you pay monthly.");
-    }
-    if (cfg.assistant === "both") {
-      notes.push("Claude and ChatGPT are both in this total. I would not put a staff on both in the same month.");
-    }
-    if (cfg.lmic && !claudeOn) {
-      notes.push("The $3 country rate only changes Claude, and Claude is not selected.");
-    }
-
-    if (cfg.canva) {
-      add("Canva nonprofit team", n >= 50 ? "The free team stops at 50 people" : "One team, up to 50, if Canva approves you", 0, null);
-      if (n >= 50) notes.push("Canva's free team stops at 50. On 1 December, seats past that were 50% off Canva's then-current price. That amount is not in this total.");
-    }
-
-    let year = 0;
-    lines.forEach(function (line) { year += line.year; });
-    return { lines: lines, notes: notes, feet: feet, year: year, list: hasList ? list : null, seats: n };
+  function renderJobs() {
+    const root = document.getElementById("jobs-body");
+    if (!root) return;
+    root.replaceChildren();
+    JOBS.forEach(function (item) {
+      const program = byId(item.programId);
+      if (!program) return;
+      const btn = el("button", {
+        class: "jobrow",
+        type: "button",
+        "data-program": program.id,
+      }, [
+        el("span", { class: "job-name" }, item.job),
+        el("span", { class: "job-tool" }, [
+          program.name,
+          el("small", null, item.why),
+        ]),
+        el("span", { class: "job-miss" }, item.miss),
+        el("span", { class: "job-go" }, "Open"),
+      ]);
+      btn.addEventListener("click", function () { openProgram(program.id); });
+      root.append(btn);
+    });
   }
 
   function renderInvoice() {
     const result = priceYear(readCfg());
     const root = document.getElementById("invoice");
     root.replaceChildren();
-    root.append(el("p", { class: "inv-k" }, "For the year"));
+    const head = el("div", { class: "inv-head" }, [
+      el("p", { class: "inv-k" }, "For the year"),
+      el("button", {
+        class: "packet-btn",
+        type: "button",
+        id: "copy-packet",
+      }, "Copy for the board"),
+    ]);
+    root.append(head);
     root.append(el("p", { class: "inv-total", id: "inv-total" }, money(result.year)));
     root.append(el("p", { class: "inv-sub" }, result.seats + " people. The annual price, where they sell one. Before tax."));
     const table = el("table");
@@ -915,6 +914,31 @@
     if (result.feet.length) {
       root.append(el("ul", { class: "inv-feet" }, result.feet.map(function (foot) { return el("li", null, foot); })));
     }
+    root.append(el("p", { class: "inv-actions" }, [
+      el("button", { class: "packet-btn secondary", type: "button", id: "print-packet" }, "Print this total"),
+    ]));
+
+    document.getElementById("copy-packet").addEventListener("click", function () {
+      const text = packetText(result);
+      const btn = document.getElementById("copy-packet");
+      function done(ok) {
+        btn.textContent = ok ? "Copied" : "Copy failed";
+        window.setTimeout(function () { btn.textContent = "Copy for the board"; }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }).catch(function () { done(false); });
+      } else {
+        const area = document.createElement("textarea");
+        area.value = text;
+        document.body.appendChild(area);
+        area.select();
+        try { done(document.execCommand("copy")); } catch (err) { done(false); }
+        document.body.removeChild(area);
+      }
+    });
+    document.getElementById("print-packet").addEventListener("click", function () {
+      window.print();
+    });
   }
 
   function visible() {
@@ -1013,6 +1037,7 @@
         document.getElementById("q").focus();
       }
     });
+    renderJobs();
     renderInvoice();
     renderIndex();
     const hash = location.hash.replace("#", "");
@@ -1020,6 +1045,7 @@
     if (target && target.classList.contains("entry")) {
       const btn = target.querySelector("button");
       if (btn) btn.click();
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
 
