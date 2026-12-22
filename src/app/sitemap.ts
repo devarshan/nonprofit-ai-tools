@@ -4,6 +4,8 @@ import { JOBS } from "@/data/jobs";
 import { PROGRAMS } from "@/data/programs";
 import { SITE } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = ["", "/directory", "/stacks", "/calculator", "/policy", "/about", "/contact", "/use-cases", "/compare"].map(
     (path) => ({

@@ -12,6 +12,8 @@ import { CATEGORY_LABELS, getProgramBySlug, PROGRAMS } from "@/data/programs";
 import { JOBS } from "@/data/jobs";
 import { archiveUrlForProgram, verificationNote } from "@/lib/verification";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return PROGRAMS.map((p) => ({ slug: p.slug }));
 }

@@ -1,7 +1,8 @@
 "use client";
 
-import { useId, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { useSearchParams } from "next/navigation";
 import { Copy, Download, Printer } from "lucide-react";
 import type { PriceConfig } from "@/lib/types";
 import { STACK_PRESETS } from "@/data/presets";
@@ -12,13 +13,15 @@ import { cn } from "@/lib/utils";
 
 const SEATS = [2, 5, 10, 25, 50] as const;
 
-export function Calculator({ initialPresetId }: { initialPresetId?: string }) {
-  const [cfg, setCfg] = useState<PriceConfig>(() => {
-    const preset = STACK_PRESETS.find((p) => p.id === initialPresetId);
-    if (!preset) return DEFAULT_PRICE_CONFIG;
-    const { id: _i, label: _l, description: _d, ...rest } = preset;
-    return rest;
-  });
+export function Calculator() {
+  const searchParams = useSearchParams();
+  const presetId = searchParams.get("preset") ?? undefined;
+  const [cfg, setCfg] = useState<PriceConfig>(DEFAULT_PRICE_CONFIG);
+
+  useEffect(() => {
+    if (presetId) applyPreset(presetId);
+  }, [presetId]);
+
   const [copied, setCopied] = useState(false);
   const printRef = useRef<HTMLDivElement>(null);
   const printId = useId();

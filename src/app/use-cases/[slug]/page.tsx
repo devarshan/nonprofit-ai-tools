@@ -7,6 +7,8 @@ import { VerificationPill } from "@/components/VerificationPill";
 import { getJobBySlug, JOBS } from "@/data/jobs";
 import { getProgramById } from "@/data/programs";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return JOBS.map((j) => ({ slug: j.slug }));
 }

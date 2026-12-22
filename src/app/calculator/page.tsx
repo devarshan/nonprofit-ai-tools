@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Calculator } from "@/components/Calculator";
 import { PageHeader } from "@/components/editorial/PageHeader";
 
@@ -8,12 +9,7 @@ export const metadata: Metadata = {
     "Estimate a year of nonprofit AI and office tooling by headcount, with commercial comparison and board export.",
 };
 
-export default async function CalculatorPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ preset?: string }>;
-}) {
-  const { preset } = await searchParams;
+export default function CalculatorPage() {
   return (
     <main className="section-stack page-main">
       <PageHeader
@@ -23,7 +19,9 @@ export default async function CalculatorPage({
         description="Pick a headcount and a short stack. The total is published rates for a year, before tax, and only if they approve you. A zero still needs an application."
       />
       <div className="mt-10">
-        <Calculator initialPresetId={preset} />
+        <Suspense fallback={null}>
+          <Calculator />
+        </Suspense>
       </div>
     </main>
   );

@@ -6,6 +6,8 @@ import { getProgramById } from "@/data/programs";
 import { PageHero } from "@/components/editorial/PageHero";
 import { CatchCallout } from "@/components/CatchCallout";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return COMPARES.map((c) => ({ slug: c.slug }));
 }

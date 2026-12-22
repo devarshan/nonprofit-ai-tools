@@ -1,8 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
   // Static HTML for crawlable tool and use-case pages.
-  // Custom domain (missionstack.org / nonprofitai.fyi) can be pointed later.
 };
 
 export default nextConfig;
