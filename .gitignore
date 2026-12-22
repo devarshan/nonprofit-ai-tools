@@ -45,3 +45,6 @@ next-env.d.ts
 
 # impeccable (local tool state/cache)
 .impeccable/
+
+# wrangler
+.wrangler/
