@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "gworkspace",
+    "slug": "google-workspace-nonprofits",
+    "name": "Workspace for Nonprofits",
+    "company": "Google",
+    "category": "office",
+    "nonprofitPrice": "$0",
+    "commercialPrice": "Google Workspace Business Standard ~$14/user/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Organizations accepted into Google for Nonprofits. Verification goes through Goodstack.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Gemini inside Docs, Gmail, and Meet. The help article names the app and the notebook. It does not name every in-app feature.",
+      "Government, healthcare, and education institutions. A charitable arm of one of those can still qualify."
+    ],
+    "summary": "Google lists the nonprofit edition at $0, capped at 2,000 users. Their nonprofit help page (answer 18865828), which I had open on 1 December 2026, says it includes the Gemini app, Gemini Notebook, and AppSheet Core.",
+    "howToClaim": [
+      "Apply for Google for Nonprofits.",
+      "Turn on the $0 edition after you are in.",
+      "Before you tell staff that Gemini is in their Docs, check a document. The help article does not promise that."
+    ],
+    "sourceUrl": "https://www.google.com/nonprofits/offerings/workspace/",
+    "sourceLabel": "Google for Nonprofits",
+    "searchKeys": "gmail drive meet gemini notebooklm workspace goodstack",
+    "relatedJobs": [
+      "free-for-501c3",
+      "office-suite"
+    ],
+    "sortOrder": 1
+  },
+  {
+    "id": "m365-basic",
+    "slug": "microsoft-365-business-basic",
+    "name": "Microsoft 365 Business Basic",
+    "company": "Microsoft",
+    "category": "office",
+    "nonprofitPrice": "$0 up to 300",
+    "commercialPrice": "Microsoft 365 Business Basic ~$6/user/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits Microsoft has validated. Read their rule on volunteers before you assign those seats.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Desktop Word, Excel, and PowerPoint.",
+      "Copilot inside the Office apps. That add-on is $25.50 a user, paid yearly."
+    ],
+    "summary": "Free for up to 300 users. Web and mobile Office, Teams, 1 TB, and Copilot Chat. The desktop apps are not in this grant.",
+    "howToClaim": [
+      "Validate the organization with Microsoft Nonprofits.",
+      "Claim Business Basic.",
+      "Have people use Copilot Chat on real work before anyone asks for the add-on."
+    ],
+    "sourceUrl": "https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits",
+    "sourceLabel": "Microsoft Nonprofits",
+    "searchKeys": "office teams copilot chat basic",
+    "relatedJobs": [
+      "free-for-501c3",
+      "office-suite"
+    ],
+    "sortOrder": 2
+  },
+  {
+    "id": "claude",
+    "slug": "claude-for-nonprofits",
+    "name": "Claude Team",
+    "company": "Anthropic",
+    "category": "assistant",
+    "nonprofitPrice": "$8, or $3",
+    "commercialPrice": "$20/user/mo (Team annual)",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits, verified with Goodstack. Two seats minimum.",
+    "eligibilityBadges": [
+      "Goodstack"
+    ],
+    "theCatch": [
+      "Pooled API credits. A seat plan is not an API grant.",
+      "A seat ceiling printed on the page I read. An earlier November note says 150, then Enterprise. I did not see that number on 1 December."
+    ],
+    "summary": "Eight dollars a seat a month. Three dollars if the organization is based in a low- or middle-income country on Anthropic's list. The plan includes Claude and Claude Code, and it requires at least two seats.",
+    "howToClaim": [
+      "Check the country list before you tell anyone the price is $8.",
+      "Verify with Goodstack.",
+      "Leave ChatGPT off the first invoice unless people will actually use both."
+    ],
+    "sourceUrl": "https://claude.com/solutions/nonprofits",
+    "sourceLabel": "Claude for Nonprofits",
+    "searchKeys": "anthropic claude code team goodstack",
+    "relatedJobs": [
+      "grant-writing",
+      "automation"
+    ],
+    "sortOrder": 3
+  },
+  {
+    "id": "chatgpt",
+    "slug": "chatgpt-business-nonprofits",
+    "name": "ChatGPT Business",
+    "company": "OpenAI",
+    "category": "assistant",
+    "nonprofitPrice": "$8 Standard",
+    "commercialPrice": "$20/user/mo (Business annual)",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits in a supported country. Business is a team plan, so the minimum is two seats.",
+    "eligibilityBadges": [
+      "Goodstack"
+    ],
+    "theCatch": [
+      "Premium seats.",
+      "ChatGPT Plus, ChatGPT Pro, and the API.",
+      "A healthcare BAA on Business. That conversation is Enterprise."
+    ],
+    "summary": "Standard seats are $8 a user a month billed annually, or $10 billed monthly, after Goodstack verification. The discount is applied at checkout. Premium seats are not discounted.",
+    "howToClaim": [
+      "Verify with Goodstack.",
+      "Start ChatGPT Business, not a personal Plus subscription.",
+      "Look at the checkout. It should say $8 on Standard seats before you tell the board."
+    ],
+    "sourceUrl": "https://help.openai.com/en/articles/9359041-openai-for-nonprofits",
+    "sourceLabel": "OpenAI Help Center",
+    "searchKeys": "openai chatgpt plus pro api business standard",
+    "relatedJobs": [
+      "grant-writing",
+      "free-for-501c3"
+    ],
+    "sortOrder": 4
+  },
+  {
+    "id": "canva",
+    "slug": "canva-for-nonprofits",
+    "name": "Canva for Nonprofits",
+    "company": "Canva",
+    "category": "design",
+    "nonprofitPrice": "$0, 50 people",
+    "commercialPrice": "Canva Pro commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Registered nonprofits, NGOs, and social-impact organizations that pass Canva's review.",
+    "eligibilityBadges": [
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Another free team.",
+      "Unlimited AI use. The allowances are still there.",
+      "Every nonprofit. Canva turns away some foundations, schools, and political organizations."
+    ],
+    "summary": "One team, up to 50 people, with Pro features, including the AI assistant. Seats past 50 are 50% off Enterprise. There is not a second free team.",
+    "howToClaim": [
+      "Apply from a Canva account.",
+      "Put the people who actually publish on that one team.",
+      "Talk about Enterprise after you have counted past 50, not before."
+    ],
+    "sourceUrl": "https://www.canva.com/nonprofits/",
+    "sourceLabel": "Canva Nonprofits",
+    "searchKeys": "design pro magic studio",
+    "relatedJobs": [
+      "design"
+    ],
+    "sortOrder": 5
+  },
+  {
+    "id": "gworkspace-paid",
+    "slug": "google-workspace-standard-plus",
+    "name": "Workspace Standard and Plus",
+    "company": "Google",
+    "category": "office",
+    "nonprofitPrice": "$3.50 Standard",
+    "commercialPrice": "Business Standard ~$14 / Plus ~$22 per user/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Same Google for Nonprofits eligibility as the free edition.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A reason to pay for this and for Microsoft out of habit. Most small staffs need one paid office suite.",
+      "A single annual price for Plus. This pass has the $7.40 monthly rate."
+    ],
+    "summary": "Business Standard is $3.50 a user a month on a one-year commitment, or $4.20 billed monthly. Business Plus is $7.40 billed monthly. I did not copy a separate one-year Plus price. Both plans sit under the same 2,000-user nonprofit cap as the free edition.",
+    "howToClaim": [
+      "Name the thing the free edition will not do before you sign a year of Standard.",
+      "Compare Standard and Plus on Google's own table, not on a roundup."
+    ],
+    "sourceUrl": "https://www.google.com/nonprofits/offerings/workspace/",
+    "sourceLabel": "Google for Nonprofits",
+    "searchKeys": "business standard plus",
+    "relatedJobs": [],
+    "sortOrder": 6
+  },
+  {
+    "id": "m365-prem",
+    "slug": "microsoft-365-business-premium",
+    "name": "Microsoft 365 Business Premium",
+    "company": "Microsoft",
+    "category": "office",
+    "nonprofitPrice": "$5.50",
+    "commercialPrice": "Microsoft 365 Business Premium ~$22/user/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits that need the desktop apps or the stronger security tools.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "The Copilot add-on. It is not bundled into the $5.50.",
+      "A reason to buy Premium when Basic already covers the work."
+    ],
+    "summary": "Desktop apps, Copilot Chat, and the security features, at $5.50 a user a month paid yearly. The Copilot add-on is still $25.50 on top of that.",
+    "howToClaim": [
+      "Price Basic at $0 first.",
+      "Move up for a feature you can name."
+    ],
+    "sourceUrl": "https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits",
+    "sourceLabel": "Microsoft Nonprofits",
+    "searchKeys": "premium desktop security",
+    "relatedJobs": [],
+    "sortOrder": 7
+  },
+  {
+    "id": "m365-e3",
+    "slug": "microsoft-365-e3",
+    "name": "Microsoft 365 E3",
+    "company": "Microsoft",
+    "category": "office",
+    "nonprofitPrice": "$9.75",
+    "commercialPrice": "Microsoft 365 E3 ~$36/user/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits that already know they need E3.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "The $25.50 Copilot add-on.",
+      "A sensible default for a ten-person shop."
+    ],
+    "summary": "E3 is $9.75 a user a month, paid yearly, on Microsoft's nonprofit page. Copilot Chat is included. The Copilot add-on is not. For a small staff, Business Premium is the nearer step up from Basic.",
+    "howToClaim": [
+      "Read it next to Business Premium before you commit the year."
+    ],
+    "sourceUrl": "https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits",
+    "sourceLabel": "Microsoft Nonprofits",
+    "searchKeys": "e3 enterprise",
+    "relatedJobs": [],
+    "sortOrder": 8
+  },
+  {
+    "id": "m365-copilot",
+    "slug": "microsoft-365-copilot",
+    "name": "Microsoft 365 Copilot",
+    "company": "Microsoft",
+    "category": "office",
+    "nonprofitPrice": "$25.50",
+    "commercialPrice": "$30/user/mo",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "People who already sit on a qualifying plan and spend the day in the Office apps.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Copilot Chat.",
+      "A grant that stands on its own. No base license, no add-on.",
+      "Metered agents. Those can cost more."
+    ],
+    "summary": "The add-on that puts Copilot inside Word, Excel, Outlook, and Teams. $25.50 a user a month, paid yearly. It needs a qualifying Microsoft 365 license underneath it. Copilot Chat, which Business Basic already includes, is not this product.",
+    "howToClaim": [
+      "Use Copilot Chat first.",
+      "Confirm the base license qualifies.",
+      "Budget $25.50. Do not budget zero."
+    ],
+    "sourceUrl": "https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits",
+    "sourceLabel": "Microsoft Nonprofits",
+    "searchKeys": "copilot addon word excel",
+    "relatedJobs": [],
+    "sortOrder": 9
+  },
+  {
+    "id": "claude-ent",
+    "slug": "claude-enterprise",
+    "name": "Claude Enterprise",
+    "company": "Anthropic",
+    "category": "assistant",
+    "nonprofitPrice": "Quoted",
+    "commercialPrice": "Quoted (no public seat price)",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits that have outgrown Team.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A rate you can check out yourself."
+    ],
+    "summary": "Enterprise is on the nonprofit page. I did not find a printed percent on 1 December. Do not borrow 75% from a roundup and attach it to Claude.",
+    "howToClaim": [
+      "Ask for the rate in writing, and ask what happens to API use."
+    ],
+    "sourceUrl": "https://claude.com/solutions/nonprofits",
+    "sourceLabel": "Claude for Nonprofits",
+    "searchKeys": "anthropic enterprise",
+    "relatedJobs": [],
+    "sortOrder": 10
+  },
+  {
+    "id": "chatgpt-ent",
+    "slug": "chatgpt-enterprise",
+    "name": "ChatGPT Enterprise",
+    "company": "OpenAI",
+    "category": "assistant",
+    "nonprofitPrice": "Up to 75% off",
+    "commercialPrice": "Quoted (up to 75% off Enterprise)",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Larger nonprofits that are ready for an enterprise deployment.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A per-seat rate you can multiply.",
+      "The Business Standard discount. Different plan."
+    ],
+    "summary": "Larger nonprofits can ask sales for up to 75% off Enterprise. That sentence is on OpenAI's nonprofit page. It is not the $8 Business checkout, and there is no published price per seat.",
+    "howToClaim": [
+      "Verify eligibility, then talk to sales. The $8 rate will not be the answer."
+    ],
+    "sourceUrl": "https://help.openai.com/en/articles/9359041-openai-for-nonprofits",
+    "sourceLabel": "OpenAI Help Center",
+    "searchKeys": "openai enterprise",
+    "relatedJobs": [],
+    "sortOrder": 11
+  },
+  {
+    "id": "perplexity",
+    "slug": "perplexity-enterprise",
+    "name": "Perplexity Enterprise",
+    "company": "Perplexity",
+    "category": "assistant",
+    "nonprofitPrice": "25% off Enterprise",
+    "commercialPrice": "Perplexity Enterprise list (percent off, no seat $)",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Eligible organizations applying with an organizational email.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A dollar figure. Get one in the reply before you compare it with Claude or ChatGPT.",
+      "Any discount on consumer Pro. Do not invent a $30 rate."
+    ],
+    "summary": "Twenty-five percent off Enterprise Pro and Enterprise Max, for eligible nonprofits, for schools that are not already in the student program, and for government. The page prints a percent, not a seat price. Consumer Pro is marked as having no nonprofit discount.",
+    "howToClaim": [
+      "Use the discount request on the plan page, then wait for the dollar rate."
+    ],
+    "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+    "sourceLabel": "Perplexity Help Center",
+    "searchKeys": "enterprise pro max research",
+    "relatedJobs": [
+      "grant-writing"
+    ],
+    "sortOrder": 12
+  },
+  {
+    "id": "adobe",
+    "slug": "adobe-for-nonprofits",
+    "name": "Express, Creative Cloud, Acrobat",
+    "company": "Adobe",
+    "category": "design",
+    "nonprofitPrice": "Express free",
+    "commercialPrice": "Adobe Express Premium / Creative Cloud list",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofit staff. Beneficiaries, donors, and members are out. Adobe also lists private foundations and many healthcare, government, and education entities.",
+    "eligibilityBadges": [
+      "TechSoup",
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Unrestricted Firefly credits, and Acrobat AI Assistant. Do not assume either one is in the grant.",
+      "Donated Creative Cloud. It is discounted, not given."
+    ],
+    "summary": "Up to 50 Express Premium licenses at no charge. Up to 10 Acrobat Pro licenses at a discount, described as one-year subscriptions. Creative Cloud Pro is discounted through TechSoup, and the FAQ does not cap how many of those you can buy.",
+    "howToClaim": [
+      "Request Express separately from Creative Cloud.",
+      "Ask whether Firefly credits are included, and for how long.",
+      "Buy Creative Cloud through TechSoup."
+    ],
+    "sourceUrl": "https://www.adobe.com/nonprofits.html",
+    "sourceLabel": "Adobe for Nonprofits",
+    "searchKeys": "firefly express acrobat creative cloud techsoup",
+    "relatedJobs": [],
+    "sortOrder": 13
+  },
+  {
+    "id": "descript",
+    "slug": "descript-nonprofit",
+    "name": "Descript nonprofit plan",
+    "company": "Descript",
+    "category": "design",
+    "nonprofitPrice": "$8, max 3",
+    "commercialPrice": "Descript Hobbyist ~$12\u201324/editor/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Qualifying 501(c)(3) nonprofits. Students, teachers, and academic staff are on the same price, which is a different door.",
+    "eligibilityBadges": [
+      "501(c)(3)",
+      "Direct"
+    ],
+    "theCatch": [
+      "A fourth editor at this rate.",
+      "Business or Enterprise limits."
+    ],
+    "summary": "Hobbyist features at $8 an editor a month billed annually, or $12 if you pay monthly. Three editor seats on a Drive. This is not the Business plan, and media minutes and AI credits still run out.",
+    "howToClaim": [
+      "Apply with an organizational email.",
+      "Count editors. People who only watch a cut do not need one of the three seats."
+    ],
+    "sourceUrl": "https://help.descript.com/billing-payments-plans/nfp-edu",
+    "sourceLabel": "Descript Help Center",
+    "searchKeys": "video podcast edit",
+    "relatedJobs": [],
+    "sortOrder": 14
+  },
+  {
+    "id": "eleven",
+    "slug": "elevenlabs-impact",
+    "name": "ElevenLabs Impact",
+    "company": "ElevenLabs",
+    "category": "design",
+    "nonprofitPrice": "Apply",
+    "commercialPrice": "ElevenLabs Pro/Creator list",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits, and, through other doors, people with voice loss, clinicians, students, and museums. Read which door you are using.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A duration you can type into a budget from the page as it stood on 1 December.",
+      "An automatic yes."
+    ],
+    "summary": "The Impact page asks nonprofits to apply for free access, with the emphasis on education, healthcare, and culture. On 1 December it did not restate a 12-month Pro grant. An earlier November note described that term. The current page does not.",
+    "howToClaim": [
+      "Apply as a nonprofit, then ask which tier you received and when it ends before you plan a year of audio on it."
+    ],
+    "sourceUrl": "https://elevenlabs.io/impact",
+    "sourceLabel": "ElevenLabs Impact",
+    "searchKeys": "voice audio speech",
+    "relatedJobs": [],
+    "sortOrder": 15
+  },
+  {
+    "id": "notion",
+    "slug": "notion-for-nonprofits",
+    "name": "Notion Plus",
+    "company": "Notion",
+    "category": "work",
+    "nonprofitPrice": "50% off Plus",
+    "commercialPrice": "Notion Plus list (~$10/member/mo annual)",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Civil society organizations that can document nonprofit status.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Notion AI that lives on Business. The nonprofit cut is commonly Plus-only.",
+      "A workspace that is already on Business. Confirm which plan the form actually discounts before you budget AI seats."
+    ],
+    "summary": "Half off Plus for verified nonprofits. Several independent reads of Notion's nonprofit page say the discount is Plus, not Business. Notion AI features that matter for drafting sit on Business, which is the plan the discount usually leaves out.",
+    "howToClaim": [
+      "Apply with the workspace ID on Notion's nonprofit form.",
+      "Ask in writing whether Notion AI / Agent is included before you tell staff the half-off price covers AI."
+    ],
+    "sourceUrl": "https://www.notion.com/nonprofits",
+    "sourceLabel": "Notion for nonprofits",
+    "searchKeys": "notion plus business ai agent workspace docs wiki nonprofit",
+    "relatedJobs": [
+      "collaboration"
+    ],
+    "sortOrder": 16
+  },
+  {
+    "id": "slack",
+    "slug": "slack-for-nonprofits",
+    "name": "Slack for Nonprofits",
+    "company": "Slack",
+    "category": "work",
+    "nonprofitPrice": "Pro free to 250",
+    "commercialPrice": "Slack Pro ~$7.25/user/mo commercial",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Workspaces that pass Slack's list. Read the exclusions before the application, not after.",
+    "eligibilityBadges": [
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "A promise that every AI feature is inside the free Pro grant.",
+      "Eligibility, if you are government, a school, a hospital or health plan, many religious organizations, a political organization, or a private foundation. The list is specific."
+    ],
+    "summary": "Pro is free for workspaces of 250 members or fewer, and 85% off above that. Business+ is 85% off at any size. Whether Slack AI is included still depends on the plan you land on.",
+    "howToClaim": [
+      "Read who qualifies.",
+      "Decide whether the AI you want is on Pro or only on Business+."
+    ],
+    "sourceUrl": "https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount",
+    "sourceLabel": "Slack Help Center",
+    "searchKeys": "chat business plus ai",
+    "relatedJobs": [
+      "collaboration",
+      "free-for-501c3"
+    ],
+    "sortOrder": 17
+  },
+  {
+    "id": "airtable",
+    "slug": "airtable-team-nonprofits",
+    "name": "Airtable Team",
+    "company": "Airtable",
+    "category": "automation",
+    "nonprofitPrice": "$12 a user",
+    "commercialPrice": "$24/user/mo (Team)",
+    "verificationDate": "2026-12-01",
+    "verifiedFresh": true,
+    "eligibility": "Qualifying nonprofits and accredited educational organizations.",
+    "eligibilityBadges": [
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Omni. If you wanted Airtable for the AI, this discount does not get you there.",
+      "Healthcare, religious, government, political, and private-foundation accounts, when those exclusions apply to you."
+    ],
+    "summary": "Half of the $24 monthly Team rate, so $12 a user a month, $144 a year. The annual-plan discount does not stack on top of the nonprofit price. Airtable AI, also called Omni, cannot be added to this plan. The help article says so.",
+    "howToClaim": [
+      "Apply from an existing Airtable account. If the reason was Omni, stop here."
+    ],
+    "sourceUrl": "https://support.airtable.com/articles/4920135568-applying-for-non-profit-education-and-student-airtable-plans",
+    "sourceLabel": "Airtable Help Center",
+    "searchKeys": "database omni ai excluded team",
+    "relatedJobs": [
+      "automation",
+      "collaboration"
+    ],
+    "sortOrder": 18
+  },
+  {
+    "id": "zoom",
+    "slug": "zoom-for-nonprofits",
+    "name": "Zoom for nonprofits",
+    "company": "Zoom",
+    "category": "meetings",
+    "nonprofitPrice": "50% off select annual",
+    "commercialPrice": "Zoom Workplace Pro / Business list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Qualifying 501(c)(3) nonprofits and public libraries (or international equivalent) with operating budgets of $10 million or less, verified by Goodstack. Schools, hospitals, government, and most non-501(c)(3) designations are out.",
+    "eligibilityBadges": [
+      "501(c)(3)",
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Annual plans only: Workplace Pro, Workplace Business, Large Meeting up to 1,000, and Webinar up to 5,000. Monthly and other SKUs stay at list.",
+      "TechSoup's Zoom partnership ended in May 2025. Old TechSoup Zoom receipts do not renew this discount.",
+      "AI Companion is not promised inside the 50 percent SKUs. Ask before you budget Companion as free.",
+      "Direct sales quotes are ineligible. Web-purchased annual accounts can still apply."
+    ],
+    "summary": "On 3 December 2026, Zoom Cares prints a global 50 percent nonprofit discount on select annual Zoom Workplace and meeting add-ons after Goodstack verification. TechSoup no longer sells Zoom for nonprofits.",
+    "howToClaim": [
+      "Open Zoom Cares, choose the $10 million or less budget path, and complete Goodstack verification.",
+      "Wait for Goodstack's email (often 2 to 3 business days) with purchase or renewal instructions.",
+      "Ask in writing whether AI Companion sits inside the discounted product or bills next to it."
+    ],
+    "sourceUrl": "https://www.zoom.com/en/zoom-cares/",
+    "sourceLabel": "Zoom Cares",
+    "searchKeys": "zoom cares goodstack workplace pro business webinar companion nonprofit",
+    "relatedJobs": [
+      "meeting-notes"
+    ],
+    "sortOrder": 19
+  },
+  {
+    "id": "atlassian",
+    "slug": "atlassian-for-nonprofits",
+    "name": "Atlassian and Loom",
+    "company": "Atlassian",
+    "category": "work",
+    "nonprofitPrice": "$0 up to 25",
+    "commercialPrice": "Jira/Confluence/Loom Cloud list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits and social enterprises that are non-governmental and non-political. Goodstack verifies them.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "User 26 at the free rate.",
+      "Government and political organizations, when those exclusions apply.",
+      "Assuming every AI add-on is inside the free tier without checking the current license table."
+    ],
+    "summary": "On 3 December 2026, Atlassian's nonprofit page advertises 100% off Loom, Jira, and Confluence for up to 25 users, and 50-100% off Atlassian apps for eligible nonprofits and social enterprises. Confirm the current Social Impact License matrix on their discount-pricing page before you migrate. Rovo and other AI features depend on the products in the grant.",
+    "howToClaim": [
+      "Read the Atlassian page again before you move Jira. Count users against 25."
+    ],
+    "sourceUrl": "https://www.atlassian.com/teams/nonprofits",
+    "sourceLabel": "Atlassian for nonprofits",
+    "searchKeys": "jira confluence loom rovo",
+    "relatedJobs": [
+      "collaboration"
+    ],
+    "sortOrder": 20
+  },
+  {
+    "id": "monday",
+    "slug": "monday-for-nonprofits",
+    "name": "monday.com",
+    "company": "monday.com",
+    "category": "work",
+    "nonprofitPrice": "10 free seats",
+    "commercialPrice": "monday Pro / Enterprise list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits with valid charitable status. Exclusions apply.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Free, unlimited AI credits. The page advertises 33% off AI capabilities, not unlimited credits.",
+      "An Enterprise purchase below whatever seat minimum they currently enforce."
+    ],
+    "summary": "On 3 December 2026, monday.com still advertises 10 free seats for the nonprofit program, 70% off additional seats, and 33% off AI capabilities. Confirm the current seat grant and AI credit terms on their pricing page before you budget.",
+    "howToClaim": [
+      "Check the current seat grant on monday's page, and get the AI credit number in the quote."
+    ],
+    "sourceUrl": "https://monday.com/w/nonprofits",
+    "sourceLabel": "monday.com nonprofits",
+    "searchKeys": "project pro enterprise",
+    "relatedJobs": [],
+    "sortOrder": 21
+  },
+  {
+    "id": "asana",
+    "slug": "asana-for-nonprofits",
+    "name": "Asana",
+    "company": "Asana",
+    "category": "work",
+    "nonprofitPrice": "50% off",
+    "commercialPrice": "Starter/Advanced list (undiscounted)",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Qualifying nonprofits with 501(c)(3) or equivalent, and public libraries with valid nonprofit status. K-12 and higher ed use Asana for Education instead.",
+    "eligibilityBadges": [
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "A printed Enterprise price.",
+      "Eligibility for hospitals and hospital auxiliaries.",
+      "Whether every AI feature sits on the discounted Starter or Advanced plan. Ask before you upgrade."
+    ],
+    "summary": "On 3 December 2026, Asana still offers 50% off Starter or Advanced for qualifying nonprofits, public libraries, and equivalent international designations. Enterprise is by contact. Hospitals and hospital auxiliaries are excluded.",
+    "howToClaim": [
+      "Select how many users you need on the nonprofit page.",
+      "Complete verification.",
+      "Upgrade from free trial with the 50% discount applied to Starter or Advanced."
+    ],
+    "sourceUrl": "https://asana.com/industry/nonprofit",
+    "sourceLabel": "Asana for nonprofits",
+    "searchKeys": "projects tasks",
+    "relatedJobs": [],
+    "sortOrder": 22
+  },
+  {
+    "id": "miro",
+    "slug": "miro-for-nonprofits",
+    "name": "Miro",
+    "company": "Miro",
+    "category": "work",
+    "nonprofitPrice": "30% off",
+    "commercialPrice": "Starter/Business/Enterprise list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations that can show recognized nonprofit status.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A refund on a plan you already paid.",
+      "Combining with volume discounts or other product-level promotions. The help article says you cannot.",
+      "A separate pool of free AI credits beyond the plan allowance."
+    ],
+    "summary": "On 3 December 2026, Miro still offers eligible NPOs 30% off paid plans. That can combine with Miro's standard annual discount (20%) on Starter and Business for about 44% off. It does not apply to previous purchases.",
+    "howToClaim": [
+      "Apply before you subscribe."
+    ],
+    "sourceUrl": "https://help.miro.com/hc/en-us/articles/360026839633-Miro-for-non-profits",
+    "sourceLabel": "Miro help center",
+    "searchKeys": "whiteboard boards",
+    "relatedJobs": [],
+    "sortOrder": 23
+  },
+  {
+    "id": "otter",
+    "slug": "otter-techsoup",
+    "name": "Otter via TechSoup",
+    "company": "Otter",
+    "category": "meetings",
+    "nonprofitPrice": "Via TechSoup",
+    "commercialPrice": "Otter Business list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Verified nonprofits buying through TechSoup.",
+    "eligibilityBadges": [
+      "TechSoup"
+    ],
+    "theCatch": [
+      "A percent printed on Otter's own help page as of 3 December 2026.",
+      "Year two at the same TechSoup rate. Confirm renewal before you move all notes.",
+      "Any path around TechSoup. Otter says TechSoup is currently the only way."
+    ],
+    "summary": "On 3 December 2026, Otter still routes the nonprofit Business discount through TechSoup only. The Otter help article no longer prints a 72% year-1 figure on the page I opened. Do not budget 72% until you read the live TechSoup offer.",
+    "howToClaim": [
+      "Open the TechSoup offer, not the public Otter price, and write down year two before you move the notes."
+    ],
+    "sourceUrl": "https://help.otter.ai/hc/en-us/articles/15871360236951-Otter-x-TechSoup-Nonprofit-discount",
+    "sourceLabel": "Otter help center",
+    "searchKeys": "transcription meetings techsoup",
+    "relatedJobs": [
+      "meeting-notes"
+    ],
+    "sortOrder": 24
+  },
+  {
+    "id": "fireflies",
+    "slug": "fireflies-nonprofits",
+    "name": "Fireflies",
+    "company": "Fireflies",
+    "category": "meetings",
+    "nonprofitPrice": "10% off",
+    "commercialPrice": "Pro/Business/Enterprise list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits and NGOs. The request uses an organizational email.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A large discount. Ten percent is the published cut.",
+      "A waiver of plan limits."
+    ],
+    "summary": "On 3 December 2026, Fireflies still lists a 10% discount on Pro, Business, or Enterprise for NGOs, students, and nonprofits, monthly or yearly. Recording and storage limits stay with the plan.",
+    "howToClaim": [
+      "Compare it with one other recorder. Buying both is how a small staff wastes a renewal."
+    ],
+    "sourceUrl": "https://guide.fireflies.ai/articles/8062778578-learn-about-discounts-on-the-fireflies-pricing-plan",
+    "sourceLabel": "Fireflies guide",
+    "searchKeys": "meetings notes transcription",
+    "relatedJobs": [
+      "meeting-notes"
+    ],
+    "sortOrder": 25
+  },
+  {
+    "id": "make",
+    "slug": "make-ngo-program",
+    "name": "Make NGO program",
+    "company": "Make",
+    "category": "automation",
+    "nonprofitPrice": "12 months Pro",
+    "commercialPrice": "Make Pro list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Registered, nonpartisan, cause-based organizations that Make selects.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A guaranteed acceptance.",
+      "Anything past the twelfth month.",
+      "Political or religious affiliations. Make says those are excluded for neutrality.",
+      "Schools and universities under this NGO grant."
+    ],
+    "summary": "On 3 December 2026, Make's NGO program still offers selected organizations a one-year Make Pro plan with 40,000 operations a month. Acceptance is selective. Political and religious affiliations are out. Schools use a different Academic Alliance path.",
+    "howToClaim": [
+      "Create a free Make account first, then wait about two days.",
+      "Apply from the NGO program form with the account email.",
+      "Name a person who will own the automations. A free seat with no owner is shelfware."
+    ],
+    "sourceUrl": "https://www.make.com/ngo-program",
+    "sourceLabel": "Make NGO program",
+    "searchKeys": "integromat automation ngo operations",
+    "relatedJobs": [
+      "automation"
+    ],
+    "sortOrder": 26
+  },
+  {
+    "id": "zapier",
+    "slug": "zapier-for-nonprofits",
+    "name": "Zapier",
+    "company": "Zapier",
+    "category": "automation",
+    "nonprofitPrice": "15% off",
+    "commercialPrice": "Zapier plan list (not task overages)",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations with recognized nonprofit status.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A discount on pay-per-task AI steps.",
+      "A discount on outside API charges.",
+      "Discounts on more than one plan at once. The page says a single plan."
+    ],
+    "summary": "On 3 December 2026, Zapier still advertises a 15% nonprofit discount on a single plan for the organization. See their pricing page for which plan fits.",
+    "howToClaim": [
+      "Apply before you pick a plan, and read how AI steps are billed. That line is often the real cost."
+    ],
+    "sourceUrl": "https://zapier.com/non-profits",
+    "sourceLabel": "Zapier for non-profits",
+    "searchKeys": "automation zaps tasks",
+    "relatedJobs": [
+      "automation"
+    ],
+    "sortOrder": 27
+  },
+  {
+    "id": "salesforce",
+    "slug": "salesforce-power-of-us",
+    "name": "Power of Us",
+    "company": "Salesforce",
+    "category": "audience",
+    "nonprofitPrice": "10 licenses free",
+    "commercialPrice": "Nonprofit Cloud paid list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofit organizations and educational institutions that pass Salesforce Power of Us review and stay in compliance with Salesforce Acceptable Use rules.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A migration or implementation partner. The donated licenses do not move your data for you.",
+      "Unlimited Agentforce or AI credits as part of the free Core seats. Confirm what sits outside the donated licenses before budgeting AI.",
+      "Premier Success before a paid purchase. Salesforce activates Premier Success when the nonprofit makes its first paid purchase."
+    ],
+    "summary": "On 3 December 2026, Salesforce's Power of Us page still prints 10 Nonprofit Cloud Core licenses at no cost after approval. Extra licenses are discounted for eligible nonprofits. Premier Success starts with the first paid purchase. Implementation is not donated.",
+    "howToClaim": [
+      "Read the Power of Us eligibility materials, then apply through the Power of Us portal.",
+      "After approval, log in to select products and confirm which seats are donated versus discounted.",
+      "Budget a migration or partner separately. Do not treat the donated seats as a turnkey CRM."
+    ],
+    "sourceUrl": "https://www.salesforce.com/company/power-of-us/",
+    "sourceLabel": "Salesforce Power of Us Program",
+    "searchKeys": "crm nonprofit cloud power of us licenses agentforce",
+    "relatedJobs": [
+      "donor-management"
+    ],
+    "sortOrder": 28,
+    "sourceArchiveUrl": "https://web.archive.org/web/20261203180838/https://www.salesforce.com/company/power-of-us/"
+  },
+  {
+    "id": "hubspot",
+    "slug": "hubspot-for-nonprofits",
+    "name": "HubSpot",
+    "company": "HubSpot",
+    "category": "audience",
+    "nonprofitPrice": "40% off",
+    "commercialPrice": "HubSpot Professional/Enterprise list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "New customers registered as nonprofits, in the regions HubSpot lists. Check the map.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Starter, if sales still excludes it.",
+      "A subscription you already pay for, if the offer is new-customer only.",
+      "A small bill, automatically. Price the post-discount total including onboarding."
+    ],
+    "summary": "On 3 December 2026, HubSpot's nonprofit page still leads with 40% off. Talk to sales for the exact products, regions, and whether Starter or existing subscriptions are excluded. Forty percent off a large plan can still be the wrong bill.",
+    "howToClaim": [
+      "Price the bill after the discount, including onboarding, against a year of actual budget."
+    ],
+    "sourceUrl": "https://www.hubspot.com/nonprofits",
+    "sourceLabel": "HubSpot for nonprofits",
+    "searchKeys": "crm marketing",
+    "relatedJobs": [
+      "donor-management"
+    ],
+    "sortOrder": 29
+  },
+  {
+    "id": "mailchimp",
+    "slug": "mailchimp-nonprofit-discount",
+    "name": "Mailchimp",
+    "company": "Mailchimp",
+    "category": "audience",
+    "nonprofitPrice": "15% off",
+    "commercialPrice": "Mailchimp marketing-plan list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Verified nonprofits and charities.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A credit after you have already paid.",
+      "Any AI allowance hiding inside the 15%. This is a mail discount."
+    ],
+    "summary": "On 3 December 2026, Mailchimp still offers 15% off to verified nonprofits and charities. Request the discount before you buy. Retroactive discounts and refunds are not available.",
+    "howToClaim": [
+      "Send the paperwork to billing first. Buying and then asking does not work, on this reading."
+    ],
+    "sourceUrl": "https://mailchimp.com/help/about-nonprofit-discount/",
+    "sourceLabel": "Mailchimp help",
+    "searchKeys": "email marketing",
+    "relatedJobs": [],
+    "sortOrder": 30
+  },
+  {
+    "id": "buffer",
+    "slug": "buffer-for-nonprofits",
+    "name": "Buffer",
+    "company": "Buffer",
+    "category": "audience",
+    "nonprofitPrice": "50% off",
+    "commercialPrice": "Buffer paid-plan list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations that can show nonprofit or charitable status.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A waiver of channel caps or AI caps. Those stay where the plan put them."
+    ],
+    "summary": "On 3 December 2026, Buffer still offers 50% off every paid plan for qualifying nonprofits and charities. Open-source projects with 1,000+ GitHub stars can email for the same rate.",
+    "howToClaim": [
+      "Confirm the discount is on the account before you connect every channel."
+    ],
+    "sourceUrl": "https://buffer.com/nonprofits",
+    "sourceLabel": "Buffer for nonprofits",
+    "searchKeys": "social scheduling",
+    "relatedJobs": [],
+    "sortOrder": 31
+  },
+  {
+    "id": "hootsuite",
+    "slug": "hootsuite-hootgiving",
+    "name": "HootGiving",
+    "company": "Hootsuite",
+    "category": "audience",
+    "nonprofitPrice": "Up to 60% off",
+    "commercialPrice": "Standard $99 / Professional $199 / Advanced $399 per user/mo (annual)",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A guaranteed 60% on every product and seat count. Confirm the quote.",
+      "Trial posting limits that do not match paid-plan limits."
+    ],
+    "summary": "On 3 December 2026, HootGiving still advertises up to 60% off Hootsuite Standard, Professional, or Advanced. The page prints nonprofit examples at $39 / $79 / $159 per user/month on annual billing, versus commercial $99 / $199 / $399. Apply directly or via TechSoup. The quote can still come back lower or on a different product.",
+    "howToClaim": [
+      "Request the current quote. If all you need is scheduling, compare it with Buffer."
+    ],
+    "sourceUrl": "https://www.hootsuite.com/about/hootgiving",
+    "sourceLabel": "Hootsuite HootGiving",
+    "searchKeys": "social listening",
+    "relatedJobs": [],
+    "sortOrder": 32
+  },
+  {
+    "id": "adgrants",
+    "slug": "google-ad-grants",
+    "name": "Google Ad Grants",
+    "company": "Google",
+    "category": "audience",
+    "nonprofitPrice": "Up to $10,000/mo",
+    "commercialPrice": "In-kind Search ads (not cash)",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations in Google for Nonprofits whose sites keep the Ad Grants rules.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Cash.",
+      "A guarantee you will spend the full amount.",
+      "Gemini, or Workspace. Those are separate programs."
+    ],
+    "summary": "On 3 December 2026, Google Ad Grants still offers up to $10,000 USD per month in text-based Search ads for eligible Google for Nonprofits organizations. This is advertising credit, not cash, and not Gemini or Workspace.",
+    "howToClaim": [
+      "Finish Google for Nonprofits first. Treat this as advertising work, with someone who will look at the account."
+    ],
+    "sourceUrl": "https://www.google.com/nonprofits/find-solutions/ad-grants/",
+    "sourceLabel": "Google Ad Grants",
+    "searchKeys": "ads advertising search",
+    "relatedJobs": [],
+    "sortOrder": 33
+  },
+  {
+    "id": "github",
+    "slug": "github-for-nonprofits",
+    "name": "GitHub for nonprofits",
+    "company": "GitHub",
+    "category": "build",
+    "nonprofitPrice": "Team free",
+    "commercialPrice": "GitHub Team $4/user/mo \u00b7 Enterprise Cloud list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Verified 501(c)(3) or equivalent organizations that are non-governmental, non-academic, non-commercial, and non-political. Apply through the GitHub for Nonprofits portal on an organization account.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "GitHub Copilot as a free nonprofit add-on. The nonprofit page names Team and Enterprise Cloud discounts, not Copilot.",
+      "A personal account discount. Nonprofit offers are for organization accounts.",
+      "Academic, governmental, commercial, or political organizations under this nonprofit path."
+    ],
+    "summary": "On 3 December 2026, GitHub for Nonprofits still offers verified organizations a free GitHub Team plan or 25% off GitHub Enterprise Cloud. Copilot is not printed as part of that grant. Apply from an organization account through the nonprofit portal.",
+    "howToClaim": [
+      "Join from the GitHub for Nonprofits page with an organization account, not a personal login.",
+      "Complete verification (automatic check or manual proof of status).",
+      "Budget Copilot separately unless a written offer includes it."
+    ],
+    "sourceUrl": "https://github.com/solutions/industry/nonprofits",
+    "sourceLabel": "GitHub for Nonprofits",
+    "searchKeys": "copilot excluded team enterprise social impact",
+    "relatedJobs": [
+      "build-tools",
+      "build"
+    ],
+    "sortOrder": 34,
+    "sourceArchiveUrl": "https://web.archive.org/web/20261203163655/https://github.com/solutions/industry/nonprofits"
+  },
+  {
+    "id": "azure",
+    "slug": "azure-nonprofit-credits",
+    "name": "Azure credits",
+    "company": "Microsoft",
+    "category": "build",
+    "nonprofitPrice": "$2,000 a year",
+    "commercialPrice": "Azure pay-as-you-go",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Approved eligible nonprofits.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Unlimited model use.",
+      "A credit that applies itself. Someone has to activate it in Nonprofit Hub.",
+      "Reserved instances, third-party Marketplace offers, and support plans.",
+      "Rollover into the next year. Unused credit expires."
+    ],
+    "summary": "On 3 December 2026, Microsoft still documents a $2,000 USD annual Azure Sponsorship grant for approved nonprofits. Activate within 90 days of issuance. Credit does not roll over. It does not cover reserved instances, Marketplace, or support plans.",
+    "howToClaim": [
+      "Activate the grant, then check which services the credit actually covers."
+    ],
+    "sourceUrl": "https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/claim-activate-nonprofit-azure-grant",
+    "sourceLabel": "Microsoft Learn",
+    "searchKeys": "cloud credits azure",
+    "relatedJobs": [],
+    "sortOrder": 35
+  },
+  {
+    "id": "aws",
+    "slug": "aws-nonprofit-credits",
+    "name": "AWS credits via TechSoup",
+    "company": "Amazon Web Services",
+    "category": "build",
+    "nonprofitPrice": "Up to $5,000 credit",
+    "commercialPrice": "AWS on-demand list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Eligible nonprofits. Local partner terms can differ.",
+    "eligibilityBadges": [
+      "TechSoup"
+    ],
+    "theCatch": [
+      "A fee-free grant in every country. TechSoup/partner fees can apply.",
+      "Reserved Instances, Marketplace, Route 53 domains, crypto mining, and some support fees.",
+      "Educational institutions under this nonprofit credit program."
+    ],
+    "summary": "On 3 December 2026, AWS still documents up to $5,000 in promotional credit for eligible nonprofits via TechSoup and partner NGOs, once per fiscal year (July 1 to June 30). Credit lasts at least one year or until exhausted. Confirm any TechSoup administrative fee on the TechSoup offer page before you treat the credit as free.",
+    "howToClaim": [
+      "Decide whether the fee is worth the credit, and confirm the services you will run are on the list."
+    ],
+    "sourceUrl": "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/",
+    "sourceLabel": "AWS nonprofit credit program",
+    "searchKeys": "amazon cloud credits techsoup",
+    "relatedJobs": [],
+    "sortOrder": 36
+  },
+  {
+    "id": "gcloud",
+    "slug": "google-maps-platform-credits",
+    "name": "Google Maps Platform credits",
+    "company": "Google",
+    "category": "build",
+    "nonprofitPrice": "$250/mo credits",
+    "commercialPrice": "Google Maps Platform list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations verified through Google for Nonprofits / Goodstack. Government entities, hospitals, schools, and universities are generally out of Google for Nonprofits.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "General Google Cloud research credits of $5,000. That figure is not a current Google for Nonprofits product line.",
+      "The Workspace edition. Maps credits are a separate activation.",
+      "Unlimited Maps usage. The printed grant is $250 USD per month in Maps Platform credits."
+    ],
+    "summary": "On 3 December 2026, Google for Nonprofits prints $250 USD per month in Google Maps Platform credits for verified organizations. This is not a blank Google Cloud hosting grant, and it is not the old \"$5,000 research credits\" sentence on the researchers marketing page.",
+    "howToClaim": [
+      "Get a Google for Nonprofits account and complete Goodstack verification.",
+      "Activate Google Maps Platform credits separately from Workspace.",
+      "Do not budget production Cloud hosting from this Maps line."
+    ],
+    "sourceUrl": "https://www.google.com/nonprofits/find-solutions/maps",
+    "sourceLabel": "Google for Nonprofits \u00b7 Maps Platform",
+    "searchKeys": "maps credits google cloud nonprofit visualization",
+    "relatedJobs": [
+      "build-tools"
+    ],
+    "sortOrder": 37,
+    "sourceArchiveUrl": "https://web.archive.org/web/20261203180910/https://www.google.com/nonprofits/find-solutions/maps/"
+  },
+  {
+    "id": "claude-science",
+    "slug": "claude-team-for-scientists",
+    "name": "Claude Team for Scientists",
+    "company": "Anthropic",
+    "category": "assistant",
+    "nonprofitPrice": "Standard $0 / Premium $15",
+    "commercialPrice": "Claude Team list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Principal investigators or equivalent at accredited universities and nonprofit research institutes in natural sciences, math, CS, engineering, and related fields.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "A benefit that arrives with every charity. It is for qualifying research groups.",
+      "A second year at the same rate. After 12 months, seats renew at then-current plan pricing.",
+      "For-profit companies, CROs, and industry R&D teams."
+    ],
+    "summary": "On 3 December 2026, Anthropic's Claude Team plan for scientists still offers Standard seats at $0 and Premium at $15/user/month ($180/year) for verified research groups, for 12 months, 1 to 25 seats. It includes Claude Science, Claude Code, Claude Cowork, and pooled monthly API credits ($20 per Standard / $100 per Premium, capped at $500). This is not the general nonprofit Goodstack rate.",
+    "howToClaim": [
+      "Read the scientists plan before you apply under the general nonprofit rate and wonder why the price is different."
+    ],
+    "sourceUrl": "https://support.claude.com/en/articles/16634237-claude-team-plan-for-scientists",
+    "sourceLabel": "Anthropic support",
+    "searchKeys": "research science university",
+    "relatedJobs": [],
+    "sortOrder": 38
+  },
+  {
+    "id": "grammarly",
+    "slug": "grammarly-pro-techsoup",
+    "name": "Grammarly Pro via TechSoup",
+    "company": "Grammarly",
+    "category": "assistant",
+    "nonprofitPrice": "30% off Pro, 1 year",
+    "commercialPrice": "Grammarly Pro ~$12/member/mo annual",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "TechSoup-verified nonprofits that are new to Grammarly Pro or still on the free plan. Existing paid Pro seats usually cannot use this to renew.",
+    "eligibilityBadges": [
+      "TechSoup",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "The old free Grammarly for Nonprofits program ended 1 May 2024. Sites that still say free are wrong.",
+      "One year only. Year two is list price unless TechSoup reprints the offer.",
+      "New or free-plan subscribers only. Do not buy Pro first and then try to claim it."
+    ],
+    "summary": "Grammarly no longer runs a free nonprofit seat program. The live route is TechSoup: about 30 percent off Pro for one year for eligible new or free-plan organizations. Confirm the cart price on TechSoup before you tell the board.",
+    "howToClaim": [
+      "Join TechSoup and open the Grammarly offer page.",
+      "Stay on Free until the TechSoup checkout is approved.",
+      "Calendar a year-two renewal at full Pro list."
+    ],
+    "sourceUrl": "https://www.techsoup.org/grammarly",
+    "sourceLabel": "TechSoup Grammarly offer",
+    "searchKeys": "grammarly pro techsoup writing editor tone ai rewrite nonprofit",
+    "relatedJobs": [
+      "grant-writing"
+    ],
+    "sortOrder": 39
+  },
+  {
+    "id": "jasper",
+    "slug": "jasper-nonprofit",
+    "name": "Jasper",
+    "company": "Jasper",
+    "category": "assistant",
+    "nonprofitPrice": "20% off",
+    "commercialPrice": "Jasper Creator ~$39/seat/mo annual",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations that can prove nonprofit status to Jasper after starting a free trial.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Jasper's pricing FAQ says start a free trial first, then email hey@jasper.ai. Do not convert to paid before the discount is applied.",
+      "List prices move. Budget from the live pricing page after the reply."
+    ],
+    "summary": "Jasper's pricing page FAQ prints a 20 percent nonprofit discount. Start a free trial, email hey@jasper.ai with documentation, and wait for the cut before you pay.",
+    "howToClaim": [
+      "Start a Jasper free trial on the plan you intend to keep.",
+      "Email hey@jasper.ai with the determination letter and ask for the nonprofit discount.",
+      "Compare against Claude or ChatGPT nonprofit seats before you buy a second writing tool."
+    ],
+    "sourceUrl": "https://www.jasper.ai/pricing",
+    "sourceLabel": "Jasper pricing FAQ",
+    "searchKeys": "jasper brand voice marketing copy campaign nonprofit discount",
+    "relatedJobs": [
+      "grant-writing",
+      "design"
+    ],
+    "sortOrder": 40
+  },
+  {
+    "id": "coda",
+    "slug": "coda-nonprofit",
+    "name": "Coda Pro or Team",
+    "company": "Coda",
+    "category": "work",
+    "nonprofitPrice": "50% off Pro or Team",
+    "commercialPrice": "Coda Pro / Team list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Valid charitable status (US 501(c)(3) or local equivalent). Hospitals, educational institutions applying as one entity, most 501(c)(4) political orgs, and government offices are out.",
+    "eligibilityBadges": [
+      "501(c)(3)",
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Enterprise is excluded.",
+      "AI usage still needs a clear answer from Coda before you model it as unlimited.",
+      "Review can take up to two weeks."
+    ],
+    "summary": "Coda's help center prints 50 percent off Pro or Team for qualifying nonprofits after a form with proof of status. Enterprise is not in the discount.",
+    "howToClaim": [
+      "Open Coda's nonprofit discount form with the workspace name and determination letter.",
+      "Ask whether Coda AI is included on the discounted plan before staff turn it on."
+    ],
+    "sourceUrl": "https://help.coda.io/hc/en-us/articles/39555735684877-Discounts-for-students-teachers-nonprofits-and-startups",
+    "sourceLabel": "Coda help: nonprofit discount",
+    "searchKeys": "coda docs wiki ai team pro nonprofit",
+    "relatedJobs": [
+      "collaboration",
+      "grant-writing"
+    ],
+    "sortOrder": 41
+  },
+  {
+    "id": "linear",
+    "slug": "linear-nonprofit",
+    "name": "Linear Basic or Business",
+    "company": "Linear",
+    "category": "build",
+    "nonprofitPrice": "75% off Basic / Business",
+    "commercialPrice": "Basic $10 / Business $16 per user/mo annual",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Eligible charities at Linear's discretion. Churches, schools, government, hospitals, political orgs, grant-making foundations, and opinion-influencing orgs are listed as ineligible.",
+    "eligibilityBadges": [
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Enterprise is excluded.",
+      "Churches, schools, hospitals, foundations, and political orgs are named as out.",
+      "Approval is discretionary. Email support with proof; do not assume checkout will show 75 percent."
+    ],
+    "summary": "Linear's billing docs offer 75 percent off Basic and Business to eligible charities that email support@linear.app with proof of nonprofit status. Enterprise is not included.",
+    "howToClaim": [
+      "Email support@linear.app from the workspace admin with the determination letter.",
+      "Confirm Basic vs Business and seat count in the reply before you tell engineering the price."
+    ],
+    "sourceUrl": "https://linear.app/docs/billing-and-plans",
+    "sourceLabel": "Linear billing docs: non-profit program",
+    "searchKeys": "linear issue tracker agent nonprofit charity engineering",
+    "relatedJobs": [
+      "build",
+      "collaboration"
+    ],
+    "sortOrder": 42
+  },
+  {
+    "id": "docusign",
+    "slug": "docusign-nonprofit",
+    "name": "DocuSign eSignature / IAM",
+    "company": "DocuSign",
+    "category": "work",
+    "nonprofitPrice": "30% eSign / 50% IAM",
+    "commercialPrice": "eSignature and IAM list (IAM Standard $45/user/mo annual)",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Recognized charitable or nonprofit organizations that complete Goodstack verification in Docusign's nonprofit purchase flow. Annual plans only, within the published seat range.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Monthly plans are out. Annual only.",
+      "IAM discounts apply inside the published seat band (about 3 to 25 or 50 seats depending on the plan page). Confirm at checkout.",
+      "You can be charged the discounted price while Goodstack reviews. If verification fails, Docusign can move you to full price for the rest of the term. Use the refund window if that happens."
+    ],
+    "summary": "Docusign's own nonprofit IAM pricing page shows half-price IAM seats (for example IAM Standard at $22.50 instead of $45 per user per month on annual). The nonprofit industry FAQ confirms 30 percent off eSignature Standard and Business Pro and 50 percent off IAM, annual only, after Goodstack.",
+    "howToClaim": [
+      "Start from Docusign's nonprofit IAM or eSignature plans page, not a coupon blog.",
+      "Buy the annual plan in the nonprofit flow and finish Goodstack verification.",
+      "If you need AI agreement search, pick IAM on purpose; eSignature alone does not include it."
+    ],
+    "sourceUrl": "https://ecom.docusign.com/nonprofit/plans/iam",
+    "sourceLabel": "Docusign nonprofit IAM pricing",
+    "searchKeys": "docusign esignature iam agreements grants waivers board nonprofit",
+    "relatedJobs": [
+      "donor-management",
+      "collaboration"
+    ],
+    "sortOrder": 43
+  },
+  {
+    "id": "linkedin",
+    "slug": "linkedin-for-nonprofits",
+    "name": "LinkedIn for Nonprofits",
+    "company": "LinkedIn",
+    "category": "audience",
+    "nonprofitPrice": "Do not budget a cut",
+    "commercialPrice": "Nav Core $1,079.88/yr \u00b7 Learning $379.88/yr",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Recognized legal charities with a community benefit mission that attest to LinkedIn's anti-discrimination policy. Higher education, credit unions, hospitals, and governments are not offered the discount.",
+    "eligibilityBadges": [
+      "Direct",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Nonprofit prices are never self-serve. FAQ and product pages say 'up to 50 percent' on annual contracts after a consultant reply. The invoice line does not exist until that reply.",
+      "Published commercial ceilings you can draft against today: Sales Navigator Core US$119.99 a month or US$1,079.88 a year per license (compare-plans, updated 27 September 2026). Sales Navigator Advanced US$159.99 a month or US$1,799.88 a year. LinkedIn Learning for Teams US$379.88 a seat a year for 2 to 20 seats.",
+      "Recruiter Lite and full Recruiter do not print a public list price on LinkedIn's hiring pages (trial is marketed as $0, then checkout or sales). Do not invent a third-party dollar figure for hiring seats. Leave Recruiter blank or mark TBD until LinkedIn quotes you.",
+      "Do not halve any list price in a board packet. 'Up to 50 percent' is a ceiling claim, not an approved invoice, and spend minimums can apply.",
+      "The old 75 percent self-serve Sales Navigator Core seat ended 1 July 2026. Ads and LinkedIn Premium personal seats are not discounted."
+    ],
+    "summary": "LinkedIn for Nonprofits can discount fundraising, hiring, and learning products by up to 50 percent on annual contracts, but only after a consultant quote. MissionStack will not invent a nonprofit dollar figure. Draft against published commercial list where LinkedIn prints one (Sales Navigator and Learning for Teams). Leave Recruiter as TBD until LinkedIn replies or you open checkout yourself.",
+    "howToClaim": [
+      "Draft provisional lines only from published list: Sales Navigator Core US$1,079.88 a year per seat (or US$119.99 a month), Advanced US$1,799.88 a year (or US$159.99 a month), Learning for Teams US$379.88 a year per seat (2 to 20 seats). Mark each line provisional.",
+      "For Recruiter, put TBD. LinkedIn does not publish Recruiter Lite or full Recruiter list on the marketing pages.",
+      "Submit Contact us on the LinkedIn for Nonprofits page for the product you need. Ask for a written annual quote that names SKU, seats, term, list price, nonprofit price, and any spend minimum.",
+      "Replace every provisional or TBD line with the quoted nonprofit amount before the board votes. Typical reply window on the FAQ is under 10 days."
+    ],
+    "sourceUrl": "https://nonprofit.linkedin.com/faq",
+    "sourceLabel": "LinkedIn for Nonprofits FAQ",
+    "searchKeys": "linkedin sales navigator core advanced recruiter lite learning teams fundraising hiring nonprofit quote",
+    "relatedJobs": [
+      "donor-management",
+      "build"
+    ],
+    "sortOrder": 44
+  },
+  {
+    "id": "typeform",
+    "slug": "typeform-nonprofit",
+    "name": "Typeform",
+    "company": "Typeform",
+    "category": "audience",
+    "nonprofitPrice": "40% yearly / 25% monthly forever",
+    "commercialPrice": "Typeform paid-plan list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits and NGOs that Typeform Support accepts after the discount request form. Educators share the same NGO rates; student rates are different and temporary.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "You request a coupon through Typeform's form. There is no public code at checkout.",
+      "The coupon must match the billing cycle. A yearly coupon will not apply to a monthly cart.",
+      "AI form features follow the paid plan you land on. Confirm caps in the approval email."
+    ],
+    "summary": "Typeform's Help Center prints Educator/NGO discounts as 25 percent off monthly plans forever, or 40 percent off yearly plans forever, after you submit the support form for a coupon. Student discounts are separate and time-limited.",
+    "howToClaim": [
+      "Open Typeform's Non-profit, NGO, and student discounts help article.",
+      "Submit the linked form with nonprofit proof and the plan you want.",
+      "Apply the coupon only on the matching monthly or yearly plan."
+    ],
+    "sourceUrl": "https://help.typeform.com/hc/en-us/articles/360039728951-Non-profit-NGO-and-student-discounts-at-Typeform",
+    "sourceLabel": "Typeform Help: nonprofit discounts",
+    "searchKeys": "typeform forms surveys intake donor feedback ai nonprofit",
+    "relatedJobs": [
+      "donor-management",
+      "automation"
+    ],
+    "sortOrder": 45
+  },
+  {
+    "id": "box",
+    "slug": "box-org-nonprofit",
+    "name": "Box.org",
+    "company": "Box",
+    "category": "work",
+    "nonprofitPrice": "10 free Starter or 50%+ off",
+    "commercialPrice": "Box Business / Enterprise list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "TechSoup-validated charities with 501(c)(3)-equivalent status. Hospitals, schools, government, and credit unions are generally out; some health-service exceptions exist.",
+    "eligibilityBadges": [
+      "TechSoup",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "You need a TechSoup Validation Token before Box.org checkout.",
+      "The free Starter seats are not the same as discounted Business or Enterprise with AI add-ons."
+    ],
+    "summary": "Box.org donates up to 10 perpetual Starter licenses or at least 50 percent off Business and Enterprise plans for TechSoup-validated nonprofits. Add-ons can carry deeper cuts; confirm the plan you need for e-sign and AI features.",
+    "howToClaim": [
+      "Get a TechSoup Validation Token.",
+      "Open Box.org Get Started and pick Starter donation vs discounted Business/Enterprise."
+    ],
+    "sourceUrl": "https://www.box.org/use-box/nonprofit",
+    "sourceLabel": "Box.org nonprofit get started",
+    "searchKeys": "box cloud files esignature content ai nonprofit techsoup",
+    "relatedJobs": [
+      "office-suite",
+      "collaboration"
+    ],
+    "sortOrder": 46
+  },
+  {
+    "id": "twilio",
+    "slug": "twilio-org-impact",
+    "name": "Twilio.org Impact Access",
+    "company": "Twilio",
+    "category": "audience",
+    "nonprofitPrice": "Free units + 25%/10% off",
+    "commercialPrice": "Twilio usage list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Public-benefit nonprofits (US 501(c)(3) or Goodstack equivalents) and certain US mutual-benefit 501(c) orgs. Government, political orgs, and for-profit social enterprises are out.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "SMS, voice, and Elastic SIP Trunking print 25 percent off in the US and Canada, and 10 percent elsewhere. WhatsApp, SendGrid Email, Marketing Campaigns, Segment, and several others are excluded from the percent cut.",
+      "Free units are a kickstart bonus, not unlimited messaging. Twilio for Salesforce licenses print 50 percent off instead of 25 percent."
+    ],
+    "summary": "Twilio's Impact Access help article (updated after 4 November 2024) prints free kickstart units plus 25 percent off core messaging and voice in North America (10 percent elsewhere) after console verification with Goodstack.",
+    "howToClaim": [
+      "Create or open the Twilio account you will use in production.",
+      "Apply for Impact Access from that account and complete Goodstack or A2P verification.",
+      "Model campaigns on discounted unit rates, not on free units alone."
+    ],
+    "sourceUrl": "https://help.twilio.com/articles/360019772314-Twilio-org-Impact-Access-Program-and-Twilio-for-Startups-Credits",
+    "sourceLabel": "Twilio Help: Impact Access pricing",
+    "searchKeys": "twilio sms whatsapp voice chatbot nonprofit impact access",
+    "relatedJobs": [
+      "donor-management",
+      "automation"
+    ],
+    "sortOrder": 47
+  },
+  {
+    "id": "youtube",
+    "slug": "youtube-nonprofit-program",
+    "name": "YouTube Nonprofit Program",
+    "company": "YouTube",
+    "category": "audience",
+    "nonprofitPrice": "$0 donate buttons",
+    "commercialPrice": "Standard YouTube donation processing fees",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Active Google for Nonprofits account and a compliant YouTube channel. Channels marked Made for Kids are ineligible.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Made for Kids channels are out.",
+      "This is fee coverage on donate buttons, not free ads. Ad Grants is a separate Google program."
+    ],
+    "summary": "YouTube's nonprofit program adds Giving donate buttons and related features where YouTube covers transaction processing fees so 100 percent can reach the charity, after Google for Nonprofits verification.",
+    "howToClaim": [
+      "Finish Google for Nonprofits / Goodstack first.",
+      "Apply the YouTube Nonprofit Program to the org channel.",
+      "Do not mark the fundraising channel Made for Kids if you need donate buttons."
+    ],
+    "sourceUrl": "https://www.youtube.com/nonprofits/",
+    "sourceLabel": "YouTube Nonprofit Program",
+    "searchKeys": "youtube giving donate livestream nonprofit google",
+    "relatedJobs": [
+      "donor-management",
+      "design"
+    ],
+    "sortOrder": 48
+  },
+  {
+    "id": "zeffy",
+    "slug": "zeffy-fundraising",
+    "name": "Zeffy",
+    "company": "Zeffy",
+    "category": "audience",
+    "nonprofitPrice": "$0 platform + processing",
+    "commercialPrice": "Typical fundraising SaaS + card fees",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Registered nonprofits in supported regions (US, Canada, and expanding markets).",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Donors see an optional tip that funds Zeffy. Model conversion impact, not only $0 fees.",
+      "Supported countries only."
+    ],
+    "summary": "Zeffy advertises zero platform and card-processing fees for fundraising forms, events, peer-to-peer, and auctions, funded by optional donor contributions at checkout.",
+    "howToClaim": [
+      "Register the nonprofit on Zeffy.",
+      "Test a donation form and decide whether the tip prompt is acceptable for your donors."
+    ],
+    "sourceUrl": "https://www.zeffy.com/",
+    "sourceLabel": "Zeffy",
+    "searchKeys": "zeffy fundraising zero fee donations events peer to peer",
+    "relatedJobs": [
+      "donor-management"
+    ],
+    "sortOrder": 49
+  },
+  {
+    "id": "givebutter",
+    "slug": "givebutter",
+    "name": "Givebutter",
+    "company": "Givebutter",
+    "category": "audience",
+    "nonprofitPrice": "Free core (tips on)",
+    "commercialPrice": "Givebutter Plus add-ons",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Nonprofits and charitable campaigns that register directly.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "Free core assumes optional donor tips stay enabled.",
+      "Plus features are paid. Do not budget the free tier as full CRM automation."
+    ],
+    "summary": "Givebutter's core fundraising stack (forms, events, auctions, light CRM) is free when optional donor tips are enabled. Paid Plus unlocks more automation.",
+    "howToClaim": [
+      "Create a Givebutter org account.",
+      "Leave tips on if you need the free core, or price Plus honestly if you turn tips off."
+    ],
+    "sourceUrl": "https://givebutter.com/",
+    "sourceLabel": "Givebutter",
+    "searchKeys": "givebutter fundraising crm auctions events tips nonprofit",
+    "relatedJobs": [
+      "donor-management"
+    ],
+    "sortOrder": 50
+  },
+  {
+    "id": "okta",
+    "slug": "okta-for-good",
+    "name": "Okta for Good",
+    "company": "Okta",
+    "category": "build",
+    "nonprofitPrice": "50 free Workforce seats",
+    "commercialPrice": "Okta Workforce Identity list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Verified 501(c)(3) or international equivalents via Goodstack. Hospitals, schools, and government are generally excluded.",
+    "eligibilityBadges": [
+      "Goodstack",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "Fifty free seats is not unlimited SSO for a large network.",
+      "Auth0 and extra seats are discounted, not free."
+    ],
+    "summary": "Okta for Good donates 50 Workforce Identity Cloud licenses (SSO and MFA) for verified nonprofits, with published discounts on additional seats and Auth0 Customer Identity, plus coaching.",
+    "howToClaim": [
+      "Verify with Goodstack and apply on Okta for Good.",
+      "Map the 50 seats to staff who actually need SSO before you promise whole-network coverage."
+    ],
+    "sourceUrl": "https://www.okta.com/okta-for-good/",
+    "sourceLabel": "Okta for Good",
+    "searchKeys": "okta sso mfa auth0 identity nonprofit security",
+    "relatedJobs": [
+      "build",
+      "office-suite"
+    ],
+    "sortOrder": 51
+  },
+  {
+    "id": "trello",
+    "slug": "trello-nonprofit",
+    "name": "Trello Standard / Premium",
+    "company": "Atlassian",
+    "category": "work",
+    "nonprofitPrice": "75% off",
+    "commercialPrice": "Trello Standard / Premium list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Registered qualifying charitable nonprofits through Atlassian's nonprofit / community licensing path.",
+    "eligibilityBadges": [
+      "Direct",
+      "Goodstack"
+    ],
+    "theCatch": [
+      "This is separate from free Jira/Confluence/Loom seats. Apply for Trello on purpose.",
+      "AI features follow the paid plan you land on. Confirm what Premium includes after the cut."
+    ],
+    "summary": "Trello's nonprofit page and Atlassian community licensing print 75 percent off Standard and Premium for qualifying charities, on top of Trello's free plan.",
+    "howToClaim": [
+      "Start from Trello's nonprofit page or Atlassian's community license request.",
+      "If you already have Atlassian nonprofit seats, ask whether Trello is included or needs its own request."
+    ],
+    "sourceUrl": "https://trello.com/nonprofits",
+    "sourceLabel": "Trello for Nonprofits",
+    "searchKeys": "trello kanban boards atlassian nonprofit premium standard",
+    "relatedJobs": [
+      "collaboration",
+      "automation"
+    ],
+    "sortOrder": 52
+  },
+  {
+    "id": "tableau",
+    "slug": "tableau-techsoup",
+    "name": "Tableau via TechSoup",
+    "company": "Tableau",
+    "category": "build",
+    "nonprofitPrice": "$74 admin / 2-year seat",
+    "commercialPrice": "Tableau Desktop + Prep Builder list",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Qualifying 501(c)(3) nonprofits and public libraries with annual operating budgets of $5 million or less. Up to five products per TechSoup fiscal year (1 July to 30 June). Foundations, many religious orgs without a secular community designation, and 501(c)(1) orgs with 50 percent deductibility are out.",
+    "eligibilityBadges": [
+      "501(c)(3)",
+      "TechSoup",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "The $74 is TechSoup's admin fee for product G-49474 (TechSoup Plus members pay $37). It is not Tableau Cloud for the whole staff.",
+      "One user for two years, up to two devices. The product stops working when the term ends unless you renew through TechSoup.",
+      "Sharing interactive dashboards online still needs Tableau Cloud, Server, Reader, or Public. This donation does not include Creator on Cloud or Server."
+    ],
+    "summary": "TechSoup product G-49474, opened 3 December 2026, donates Tableau Desktop and Tableau Prep Builder for two years to one user for a $74 administrative fee ($37 for TechSoup Plus). Budget cap is $5 million. Allotment is five products per fiscal year.",
+    "howToClaim": [
+      "Open TechSoup product G-49474 (Tableau Desktop and Tableau Prep Builder, 2-Year Subscription) and confirm the live admin fee.",
+      "Order only for analysts who will author locally. Budget Cloud or Server separately if staff need shared views."
+    ],
+    "sourceUrl": "https://www.techsoup.org/products/tableau-desktop-and-tableau-prep-builder-g-49474-",
+    "sourceLabel": "TechSoup: Tableau Desktop and Prep (G-49474)",
+    "searchKeys": "tableau prep desktop analytics dashboards techsoup nonprofit",
+    "relatedJobs": [
+      "donor-management",
+      "build"
+    ],
+    "sortOrder": 53
+  },
+  {
+    "id": "dashlane",
+    "slug": "dashlane-omnix-techsoup",
+    "name": "Dashlane Omnix via TechSoup",
+    "company": "Dashlane",
+    "category": "build",
+    "nonprofitPrice": "50% off Omnix + $35 fee",
+    "commercialPrice": "Dashlane Omnix ~$8/user/mo annual",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "TechSoup-eligible nonprofits and libraries. Existing paid Dashlane professional subscribers usually cannot use this offer to cut a renewal.",
+    "eligibilityBadges": [
+      "TechSoup",
+      "Exclusions apply"
+    ],
+    "theCatch": [
+      "You pay TechSoup a $35 admin fee (less for some Plus members), then pay Dashlane the discounted Omnix rate directly.",
+      "Two or more users. Single-seat shops do not fit this SKU.",
+      "Year-two discount usually needs another TechSoup admin fee and a confirmation sent to Dashlane. Miss that step and you renew at list."
+    ],
+    "summary": "Dashlane publishes no self-serve nonprofit percent on its marketing site. TechSoup's live Dashlane Omnix card, read 3 December 2026, sells access to 50 percent off Omnix Password Management for two or more users after a $35 admin fee.",
+    "howToClaim": [
+      "Join TechSoup and open the Dashlane Omnix Access to Discounted Rates product.",
+      "Pay the admin fee, then follow TechSoup's email to buy the discounted seats from Dashlane.",
+      "Calendar the year-two TechSoup confirmation before renewal."
+    ],
+    "sourceUrl": "https://www.techsoup.org/search/products/category-security/format-download/partner-dashlane/platform-multiple%20platforms/display-100/",
+    "sourceLabel": "TechSoup: Dashlane Omnix",
+    "searchKeys": "dashlane omnix password manager techsoup security nonprofit",
+    "relatedJobs": [
+      "build",
+      "office-suite"
+    ],
+    "sortOrder": 54
+  },
+  {
+    "id": "1password",
+    "slug": "1password-for-nonprofits",
+    "name": "1Password for Nonprofits",
+    "company": "1Password",
+    "category": "build",
+    "nonprofitPrice": "No published %",
+    "commercialPrice": "Business $8.99/user/mo annual; Teams Starter $24.95/mo",
+    "verificationDate": "2026-12-03",
+    "verifiedFresh": true,
+    "eligibility": "Organizations that 1Password accepts after you create an account from the nonprofit page. Criteria are not published as a checklist.",
+    "eligibilityBadges": [
+      "Direct"
+    ],
+    "theCatch": [
+      "1Password's nonprofit page does not print a percent. Coupon sites that invent 50 percent are not citing a public SKU.",
+      "Support may be a one-time credit, a discounted account, or something else. Wait for the written offer before you model a line item.",
+      "If you need a budgetable password-manager cut today, use Dashlane via TechSoup instead."
+    ],
+    "summary": "1Password's for-nonprofits page, read 3 December 2026, says eligible groups may receive a one-time credit, discounted accounts, or similar support after you create an account with a work email. There is no published nonprofit price to put in a board packet.",
+    "howToClaim": [
+      "Open 1password.com/for-non-profits and create an account with your work email.",
+      "Reply to 1Password with whatever proof they request.",
+      "Do not put a made-up percent in the budget. Prefer Dashlane via TechSoup if you need a printed 50 percent."
+    ],
+    "sourceUrl": "https://1password.com/for-non-profits",
+    "sourceLabel": "1Password for Non-Profits",
+    "searchKeys": "1password teams business password manager nonprofit credit",
+    "relatedJobs": [
+      "build",
+      "office-suite"
+    ],
+    "sortOrder": 55
+  }
+]

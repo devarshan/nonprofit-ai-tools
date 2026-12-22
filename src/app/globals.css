@@ -1,0 +1,414 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-display: var(--font-serif);
+  --background: 36 33% 97%;
+  --foreground: 24 12% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 24 12% 10%;
+  --primary: 18 68% 46%;
+  --primary-foreground: 36 40% 98%;
+  --secondary: 36 24% 93%;
+  --secondary-foreground: 24 12% 12%;
+  --muted: 36 18% 94%;
+  --muted-foreground: 25 8% 38%;
+  --accent: 168 42% 22%;
+  --accent-foreground: 36 40% 98%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 30 16% 84%;
+  --input: 30 16% 84%;
+  --ring: 18 68% 46%;
+  --radius: 0.75rem;
+  --ink: #1c1612;
+  --copper: #c45c26;
+  --pine: #1f4d45;
+  --paper: #fbf8f4;
+  --ink-body: #2f2924;
+  --ink-muted: #4f463f;
+  --ink-subtle: #5c534c;
+  --ink-faint: #4a433c;
+  --ink-accent: #8f4a24;
+  --ink-link: #9a4318;
+  --ink-link-hover: #7a3510;
+  --ink-on-dark: #f6efe6;
+  --ink-on-dark-muted: #a8a29e;
+  --ink-catch: #3a2e26;
+  --site-header-h: 3.25rem;
+  --rule: rgb(231 221 211 / 0.95);
+  --rule-soft: rgb(231 221 211 / 0.55);
+  --surface: rgb(255 250 245 / 0.9);
+  --surface-solid: #fffdfb;
+  --shadow-sheet: 0 1px 2px rgb(28 22 18 / 0.045), 0 10px 28px rgb(28 22 18 / 0.035);
+  --shadow-inset: inset 0 1px 0 rgb(255 255 255 / 0.72);
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --site-header-h: 6.125rem; /* logo row + mobile nav */
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { -webkit-tap-highlight-color: transparent; }
+  body {
+    @apply overflow-x-clip text-foreground antialiased;
+    font-family: var(--font-sans), Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    text-rendering: optimizeLegibility;
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(ellipse 85% 55% at -5% -5%, rgb(224 122 61 / 0.11), transparent 52%),
+      radial-gradient(ellipse 70% 50% at 105% 8%, rgb(31 77 69 / 0.07), transparent 48%),
+      linear-gradient(180deg, rgb(255 253 250 / 0.35) 0%, transparent 28%);
+    background-attachment: fixed;
+  }
+  h1 {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  h2,
+  h3 {
+    font-family: var(--font-sans), Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .font-serif,
+  .serif-accent {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+  ::selection { background: #f3d2bc; }
+}
+
+@layer components {
+  .hero-wash {
+    background:
+      radial-gradient(ellipse 75% 65% at 0% 0%, rgb(224 122 61 / 0.16), transparent 58%),
+      linear-gradient(180deg, rgb(255 250 245 / 0.72) 0%, transparent 72%);
+    box-shadow: inset 0 -1px 0 var(--rule-soft);
+  }
+  .page-wash {
+    background:
+      radial-gradient(ellipse 88% 68% at 0% 0%, rgb(224 122 61 / 0.11), transparent 54%),
+      linear-gradient(180deg, rgb(255 250 245 / 0.55) 0%, transparent 100%);
+  }
+  .section-rule {
+    border-top: 1px solid var(--rule);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35);
+  }
+  .site-header {
+    @apply sticky top-0 z-40 border-b backdrop-blur-md;
+    border-color: var(--rule-soft);
+    background: rgb(251 248 244 / 0.88);
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.65), 0 8px 24px rgb(28 22 18 / 0.04);
+  }
+  .site-header-inner {
+    @apply mx-auto flex h-[3.25rem] max-w-6xl items-center gap-5 px-4 sm:px-6 lg:px-8;
+  }
+  .site-header-mobile {
+    border-top: 1px solid var(--rule-soft);
+  }
+  .brand-mark-dot {
+    @apply h-1.5 w-1.5 rounded-full;
+    background: linear-gradient(145deg, #e3894e, #c45c26);
+    box-shadow: 0 0 0 3px rgb(248 239 230 / 0.85);
+    transition: transform 150ms ease;
+  }
+  .brand-mark:hover .brand-mark-dot {
+    transform: scale(1.08);
+  }
+  .nav-link {
+    @apply rounded-md px-2.5 py-1.5 text-sm text-ink-muted transition-[color,box-shadow];
+  }
+  .nav-link-active {
+    color: var(--ink);
+    box-shadow: inset 0 -2px 0 rgb(196 92 38 / 0.65);
+  }
+  .search-shortcut {
+    @apply items-center text-sm transition-colors;
+    color: var(--ink-muted);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .nav-link:hover,
+    .search-shortcut:hover {
+      color: var(--ink);
+    }
+  }
+  .input-field {
+    @apply flex h-10 w-full rounded-[var(--radius-md)] px-3.5 text-base text-ink outline-none ring-1 ring-stone-200/90 placeholder:text-stone-400/95 focus-visible:ring-2 focus-visible:ring-[#c45c26]/40 sm:h-11 sm:text-sm;
+    background: var(--surface-solid);
+    box-shadow: var(--shadow-inset), 0 1px 2px rgb(28 22 18 / 0.03);
+  }
+  .btn-copper {
+    background-image: linear-gradient(165deg, #e3894e 0%, #c45c26 42%, #9a4318 100%);
+    color: #fffaf5;
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.28),
+      0 1px 2px rgb(154 67 24 / 0.22),
+      0 6px 16px rgb(154 67 24 / 0.12);
+  }
+  .btn-copper:hover {
+    filter: brightness(1.04);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.32),
+      0 2px 4px rgb(154 67 24 / 0.24),
+      0 8px 20px rgb(154 67 24 / 0.14);
+  }
+  .frame,
+  .sheet {
+    @apply rounded-[var(--radius-md)] ring-1;
+    background: var(--surface);
+    --tw-ring-color: rgb(231 221 211 / 0.75);
+    box-shadow: var(--shadow-sheet);
+  }
+  .frame-solid {
+    @apply rounded-[var(--radius-lg)] ring-1 ring-stone-200/75;
+    background: var(--surface-solid);
+    box-shadow: var(--shadow-sheet);
+  }
+  .index-row {
+    @apply -mx-2 flex w-full flex-wrap items-start justify-between gap-x-4 gap-y-3 rounded-md px-2 py-4 text-sm transition-colors duration-150 sm:items-center sm:py-5;
+  }
+  .list-divider > * + * {
+    border-top: 1px solid var(--rule);
+  }
+  .directory-toolbar {
+    @apply sticky z-30 -mx-4 border-b px-4 py-3.5 backdrop-blur-md sm:-mx-6 sm:px-6 sm:py-4 lg:-mx-8 lg:px-8;
+    top: var(--site-header-h);
+    border-color: var(--rule-soft);
+    background: rgb(251 248 244 / 0.92);
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.5);
+  }
+  .panel-side {
+    @apply lg:sticky lg:border-l lg:border-stone-200/70 lg:pl-10;
+  }
+  @media (min-width: 1024px) {
+    .panel-side {
+      top: calc(var(--site-header-h) + 2rem);
+    }
+  }
+  .price-strip {
+    @apply flex flex-wrap gap-x-8 gap-y-5 border-y border-stone-200/70 py-6 sm:gap-x-12;
+  }
+  .section-stack {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+  .page-main {
+    @apply pb-16 pt-10 sm:pb-20 sm:pt-12 lg:pb-24 lg:pt-14;
+  }
+  .page-column-narrow {
+    @apply mx-auto w-full max-w-3xl;
+  }
+  .directory-row {
+    @apply -mx-2 grid w-full grid-cols-1 gap-3 rounded-md px-2 py-4 text-sm transition-colors duration-150 sm:grid-cols-[minmax(0,1fr)_minmax(9.5rem,auto)] sm:items-start sm:gap-x-5 sm:py-5 md:grid-cols-[minmax(0,1fr)_minmax(11rem,auto)] md:gap-x-8 md:px-2.5;
+  }
+  .directory-row-title {
+    @apply text-base font-medium leading-snug tracking-[-0.02em] text-ink sm:text-[1.0625rem];
+    text-wrap: pretty;
+  }
+  .section-y {
+    @apply py-14 sm:py-16 lg:py-20;
+  }
+  .page-wash-bleed {
+    @apply -mx-4 px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8;
+  }
+  .catch-surface,
+  .catch-block {
+    @apply rounded-r-[var(--radius-sm)] border-l-2 border-copper/50 py-3 pl-4 pr-3 text-sm;
+    background: linear-gradient(90deg, rgb(248 239 230 / 0.62), rgb(248 239 230 / 0.08) 88%);
+  }
+  .catch-inline {
+    @apply border-l-2 border-copper/35 py-1 pl-3 text-sm leading-relaxed text-ink-body;
+  }
+  .filter-chips {
+    @apply flex gap-2 overflow-x-auto pb-2 pl-0.5 [-ms-overflow-style:none] [scrollbar-width:none];
+    scroll-padding-inline: 0.5rem;
+  }
+  .filter-chips::-webkit-scrollbar {
+    display: none;
+  }
+  .catch-surface-pulse-once { animation: none; }
+  .measure { max-width: 36rem; }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-mono text-[0.75rem] uppercase tracking-[0.14em] text-pine;
+  }
+  .brand-mark {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--ink);
+  }
+  .brand-mark-on-dark {
+    color: var(--ink-on-dark);
+  }
+  .type-accent {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--ink-accent);
+  }
+  .type-display {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-size: clamp(2.75rem, 5.5vw, 4rem);
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -0.038em;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  .type-title {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  .type-title-compact {
+    font-family: var(--font-serif), "Instrument Serif", Georgia, serif;
+    font-size: clamp(1.625rem, 3.5vw, 2rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  .type-section {
+    font-family: var(--font-sans), Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .type-section::after {
+    content: "";
+    display: block;
+    width: 2.25rem;
+    height: 1px;
+    margin-top: 0.65rem;
+    background: linear-gradient(90deg, rgb(196 92 38 / 0.5), rgb(31 77 69 / 0.15) 72%, transparent);
+  }
+  .type-subsection {
+    font-family: var(--font-sans), Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: clamp(1.125rem, 1.75vw, 1.3125rem);
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .type-card {
+    font-family: var(--font-sans), Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .type-lede {
+    font-size: clamp(1.0625rem, 2.5vw, 1.125rem);
+    line-height: 1.65;
+    color: var(--ink-body);
+  }
+  .lede-compact {
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: var(--ink-muted);
+  }
+  .meta {
+    @apply text-sm; color: var(--ink-muted);
+  }
+  .lede {
+    @apply type-lede;
+  }
+  .ink {
+    color: var(--ink);
+  }
+  .link-quiet { color: var(--ink-link); @apply underline-offset-4; }
+  @media (hover: hover) and (pointer: fine) {
+    .link-quiet:hover { color: var(--ink-link-hover); @apply underline; }
+    .index-row:hover,
+    .directory-row:hover { background: #fffaf5; }
+  }
+  .kbd {
+    @apply inline-flex h-5 min-w-5 items-center justify-center rounded px-1 font-mono text-[10px] text-stone-500 ring-1 ring-stone-200/90;
+    background: var(--surface-solid);
+    box-shadow: var(--shadow-inset);
+  }
+  .price {
+    @apply font-mono text-[0.98em] font-medium tabular-nums text-pine;
+    letter-spacing: -0.02em;
+  }
+  .choice {
+    @apply min-h-9 rounded-full px-3.5 py-2 text-sm ring-1 transition-colors;
+  }
+  .choice-on {
+    @apply text-[#fffaf5] ring-[#1c1612];
+    background: linear-gradient(165deg, #2a2420 0%, #1c1612 100%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+  }
+  .choice-off {
+    @apply bg-white/85 ring-stone-200/90 hover:bg-white;
+    color: var(--ink-subtle);
+    box-shadow: var(--shadow-inset);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .choice-off:hover { color: var(--ink); }
+  }
+  .prose-ms {
+    @apply space-y-4 text-[15px] leading-relaxed; color: var(--ink-faint);
+  }
+  .prose-ms strong {
+    @apply font-medium; color: var(--ink);
+  }
+  .prose-ms a {
+    @apply underline-offset-4 hover:underline; color: var(--ink-link);
+  }
+  .prose-ms h2 {
+    @apply type-section mt-10;
+  }
+  .text-ink-body { color: var(--ink-body); }
+  .text-ink-muted { color: var(--ink-muted); }
+  .text-ink-subtle { color: var(--ink-subtle); }
+  .text-ink-faint { color: var(--ink-faint); }
+  .catch-ink { color: var(--ink-catch); }
+  .catch-label { color: var(--ink-link); }
+  .crumb-current { color: var(--ink); font-weight: 500; }
+  .type-card a.link-quiet { color: var(--ink); }
+  .type-card a.link-quiet:hover { color: var(--ink-link); }
+  .print-only { display: none; }
+  .site-footer {
+    border-top: 1px solid var(--rule);
+    background: linear-gradient(180deg, rgb(255 253 250 / 0.55), transparent 42%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45);
+  }
+}
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  body { background: white; background-image: none; color: #1c1612; }
+  .page-wash, .hero-wash { background: none !important; }
+  .price-strip, .panel-side { break-inside: avoid; }
+  .catch-block { border-left-color: #9a4318; }
+  a { color: #1c1612; text-decoration: none; }
+}

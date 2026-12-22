@@ -1,0 +1,40 @@
+import type { StackPreset } from "@/lib/types";
+
+export const STACK_PRESETS: StackPreset[] = [
+  {
+    id: "tiny",
+    label: "2 to 5 people",
+    description: "Free office suite, one assistant, and Canva.",
+    seats: 5,
+    assistant: "claude",
+    lmic: false,
+    office: "basic",
+    copilot: false,
+    workspace: "free",
+    canva: true,
+  },
+  {
+    id: "growing",
+    label: "10 to 25 people",
+    description: "The same tools, with a seat for each person.",
+    seats: 10,
+    assistant: "claude",
+    lmic: false,
+    office: "basic",
+    copilot: false,
+    workspace: "free",
+    canva: true,
+  },
+  {
+    id: "mid",
+    label: "25 to 50 people",
+    description: "The same tools. Leave off the $25.50 Copilot add-on until Copilot Chat has been used.",
+    seats: 25,
+    assistant: "chatgpt",
+    lmic: false,
+    office: "basic",
+    copilot: false,
+    workspace: "free",
+    canva: true,
+  },
+];

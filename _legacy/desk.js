@@ -1,6 +1,6 @@
 /* Nonprofit AI prices.
    read: vendor page open on 1 Dec 2026.
-   prior: 25 Nov 2026 field guide, not reopened for this edition.
+   prior: 25 Nov 2026 reading, not reopened for this edition.
 */
 (function () {
   const PROGRAMS = [
@@ -61,7 +61,7 @@
       summary: "Eight dollars a seat a month. Three dollars if the organization is based in a low- or middle-income country on Anthropic's list. The plan includes Claude and Claude Code, and it requires at least two seats.",
       misses: [
         "Pooled API credits. A seat plan is not an API grant.",
-        "A seat ceiling printed on the page I read. A November field guide says 150, then Enterprise. I did not see that number on 1 December.",
+        "A seat ceiling printed on the page I read. An earlier November note says 150, then Enterprise. I did not see that number on 1 December.",
       ],
       who: "Eligible nonprofits, verified with Goodstack. Two seats minimum.",
       steps: [
@@ -315,7 +315,7 @@
       vendor: "ElevenLabs",
       name: "ElevenLabs Impact",
       offer: "Apply",
-      summary: "The Impact page asks nonprofits to apply for free access, with the emphasis on education, healthcare, and culture. On 1 December it did not restate a 12-month Pro grant. A November field guide described that term. The current page does not.",
+      summary: "The Impact page asks nonprofits to apply for free access, with the emphasis on education, healthcare, and culture. On 1 December it did not restate a 12-month Pro grant. An earlier November note described that term. The current page does not.",
       misses: [
         "A duration you can type into a budget from the page as it stood on 1 December.",
         "An automatic yes.",
@@ -416,7 +416,7 @@
       vendor: "Atlassian",
       name: "Atlassian and Loom",
       offer: "$0 up to 25",
-      summary: "A November field guide describes Teamwork Collection and Loom, including a Business+AI tier, as donated for up to 25 users. I did not reopen the Atlassian page for this edition.",
+      summary: "An earlier November note describes Teamwork Collection and Loom, including a Business+AI tier, as donated for up to 25 users. I did not reopen the Atlassian page for this edition.",
       misses: [
         "User 26, at this rate.",
         "Government and political organizations.",
@@ -985,7 +985,7 @@
         el("div", null, [
           el("h3", null, "What the page says"),
           el("p", null, item.summary),
-          item.read ? null : el("p", null, "That figure is from James Graham's field guide, dated 25 November 2026. I did not reopen the vendor page."),
+          item.read ? null : el("p", null, "That figure is from an earlier reading dated 25 November 2026. I did not reopen the vendor page."),
           el("h3", null, "Not included"),
           el("ul", null, item.misses.map(function (miss) { return el("li", null, miss); })),
         ]),

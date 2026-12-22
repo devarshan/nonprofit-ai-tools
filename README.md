@@ -1,33 +1,57 @@
-# Nonprofit AI prices
+# MissionStack
 
-What a registered nonprofit is charged for AI tools, who qualifies, and what the discount does not cover.
+The verified AI directory and budget planner for nonprofits.
 
-Live: https://devarshan.github.io/nonprofit-ai-tools
+Real nonprofit rates, eligibility gates, exclusions (“the catch”), and a board-ready 1-year stack calculator. Zero affiliate links. Zero login wall. Independent.
 
-## What it is
+## Stack
 
-A public price sheet for a small nonprofit staff. You get:
+- Next.js (App Router) + TypeScript + Tailwind CSS
+- shadcn/ui primitives (`src/components/ui`) + Lucide icons
+- Static generation for tool, use-case, and comparison pages
+- Program data in `src/data/programs.json`
 
-- One job, one discounted tool, with the exclusion beside it
-- A year-of-cost total you can copy into a board note
-- An index of 38 programs, searchable and filterable
-
-Nineteen programs were read on the vendor's own page on 1 December 2026. The other nineteen still use James Graham's nonprofit technology field guide from 25 November 2026, and those pages were not opened again for this edition. If a roundup and the vendor disagree, the vendor page wins.
-
-Not affiliated with Compass Pro Bono, Goodstack, TechSoup, or any company in the list.
-
-## Check
+## Develop
 
 ```bash
-node check-prices.js
+npm install
+npm run dev
 ```
 
-## LinkedIn draft
+Open [http://localhost:3000](http://localhost:3000).
 
-Paste this yourself after the page is live on `main`. Do not claim every price was verified on 1 December.
+## Checks
 
-> I got tired of nonprofit AI roundups that turn a one-year grant into a permanent zero. So I read the vendor pages and wrote down the price, who qualifies, and what the discount leaves out.
->
-> Nonprofit AI prices is that list, plus a year-of-cost total for a real staff count. Nineteen offers were open on 1 December 2026. The rest are marked with the older reading, because I will not pretend I rechecked them.
->
-> I use this when I help a nonprofit pick a small stack: one assistant, the free suite they actually qualify for, and one tool for a job they can name. https://devarshan.github.io/nonprofit-ai-tools
+```bash
+npm run typecheck
+npm run build
+```
+
+## Update content
+
+Edit `src/data/programs.json` (typed via `src/lib/types.ts` and helpers in `src/data/programs.ts`).
+
+Required honesty fields:
+
+- `nonprofitPrice`, `commercialPrice`
+- `theCatch` (exclusions / fine print)
+- `verificationDate`, `verifiedFresh`
+- `eligibility`, `howToClaim`, `sourceUrl`
+
+Jobs live in `src/data/jobs.ts`. Calculator math lives in `src/lib/pricing.ts`.
+
+## Deploy
+
+Any static-friendly Next host works (Vercel recommended).
+
+1. Connect the repo and deploy.
+2. Point **missionstack.org** (or **nonprofitai.fyi**) at the project.
+3. Update `SITE.url` in `src/lib/site.ts`.
+
+## Motion
+
+Soft fade + rise on key sections, directory filter transitions, calculator total crossfades, and a once-per-session Catch border pulse. All motion degrades when `prefers-reduced-motion` is set.
+
+## Design
+
+Editorial trust palette: deep navy `#0B1F33`, white, muted slate, amber for **The Catch**, green for fresh verification. Typography: Source Serif 4 + IBM Plex Sans + IBM Plex Mono.

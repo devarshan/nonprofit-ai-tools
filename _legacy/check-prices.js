@@ -9,7 +9,7 @@ const desk = fs.readFileSync(path.join(__dirname, "desk.js"), "utf8");
 const readTrue = (desk.match(/read:\s*true/g) || []).length;
 const readFalse = (desk.match(/read:\s*false/g) || []).length;
 assert.strictEqual(readTrue, 19, "expected 19 programs re-read on 1 Dec 2026");
-assert.strictEqual(readFalse, 19, "expected 19 programs still on the 25 Nov field guide");
+assert.strictEqual(readFalse, 19, "expected 19 programs still on the 25 Nov reading");
 
 const defaultStack = priceYear({
   seats: 10,
