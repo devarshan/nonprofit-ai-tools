@@ -1,3 +1,14 @@
+# MissionStack agent entry
+
+This repository contains MissionStack, a static Next.js directory and budget planner for nonprofit software prices. The GitHub repository is `devarshan/nonprofit-ai-tools`, and `main` is the primary branch.
+
+1. Read [`CONTEXT.md`](CONTEXT.md) and choose the task.
+2. Read [`icm/status.md`](icm/status.md) to see current state and known limitations.
+3. Open only the stage contract for your task. Load the inputs that contract lists.
+4. Before writing Next.js code, read the relevant guide in `node_modules/next/dist/docs/`.
+
+Humans setting up the project can start with [`README.md`](README.md).
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

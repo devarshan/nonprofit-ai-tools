@@ -15,3 +15,7 @@ MissionStack stays trustworthy only if vendor pages are re-opened on a drumbeat.
 5. Deploy.
 
 Use the GitHub issue template `.github/ISSUE_TEMPLATE/monthly-verification.md` so the pass leaves a paper trail.
+
+## Detailed workflow
+
+Follow the [ICM verification workflow](../icm/monthly/01_read-sources/CONTEXT.md) to record source evidence, update dependent prices, and review the change before publishing.
